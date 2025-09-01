@@ -1,0 +1,610 @@
+.page-template-happy-hour {
+  color: #240b61;
+  background: #faf8ff;
+  font-family: "FixelText-Regular";
+
+  .happy-hour {
+    &__wrapper {
+      max-width: 1240px;
+      width: 100%;
+      margin: 35px auto -108px auto;
+      padding: 0 20px 0 20px;
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      align-items: center;
+
+      @media only screen and (max-width: 768px) {
+        margin: 30px auto -84px auto;
+        gap: 16px;
+      }
+
+      img {
+        width: fit-content;
+
+        @media only screen and (max-width: 768px) {
+          width: 174px;
+        }
+      }
+
+      & > img {
+        margin-top: -18px;
+        @media only screen and (max-width: 768px) {
+          margin-top: -12px;
+          width: 80px;
+        }
+      }
+    }
+
+    &-event {
+      padding: 100px 20px !important;
+
+      @media only screen and (max-width: 768px) {
+        padding: 52px 20px !important;
+      }
+
+      p {
+        width: 90%;
+        margin: 0 auto 35px auto;
+        color: #000;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 160%;
+
+        @media only screen and (max-width: 768px) {
+          margin: 0 auto 15px auto;
+          width: 100%;
+          font-size: 14px;
+          text-align: left;
+        }
+
+        strong {
+          font-family: "FixelText-SemiBold";
+        }
+      }
+
+      img {
+        margin-bottom: 35px;
+      }
+
+      .happy-hour-img {
+        display: block;
+
+        @media only screen and (max-width: 768px) {
+          display: none;
+        }
+      }
+
+      .happy-hour-img-mob {
+        display: none;
+
+        @media only screen and (max-width: 768px) {
+          display: block;
+        }
+      }
+    }
+
+    &-sponsors {
+      padding: 100px 20px 65px 20px !important;
+
+      @media only screen and (max-width: 768px) {
+        padding: 52px 20px !important;
+      }
+
+      p {
+        width: 90%;
+        margin: 0 auto 60px auto;
+        color: #000;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 160%;
+
+        @media only screen and (max-width: 768px) {
+          width: 100%;
+          margin: 0 auto 30px auto;
+          font-size: 14px;
+          text-align: left;
+        }
+      }
+
+      a {
+        color: #240b61;
+        text-align: center;
+        font-family: "FixelText-SemiBold";
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 160%;
+        text-decoration-line: underline;
+
+        @media only screen and (max-width: 768px) {
+          font-size: 14px;
+        }
+      }
+    }
+
+    &-map {
+      padding: 100px 20px !important;
+
+      @media only screen and (max-width: 768px) {
+        padding: 54px 20px !important;
+      }
+
+      .wp-block-columns {
+        margin-top: 35px;
+
+        @media only screen and (max-width: 768px) {
+          margin-top: 20px;
+        }
+
+        .wp-block-column {
+          padding: 10px 50px;
+          border-radius: 30px;
+          background: #fff;
+          box-shadow: 0px 4px 4px 0px rgba(36, 11, 97, 0.5);
+
+          @media only screen and (max-width: 768px) {
+            padding: 10px 40px;
+            border-radius: 20px;
+          }
+
+          h4 {
+            color: #000;
+            font-family: "FixelText-SemiBold";
+            font-size: 20px;
+            line-height: 160%;
+
+            @media only screen and (max-width: 768px) {
+              font-size: 14px;
+            }
+          }
+
+          p {
+            color: #000;
+            font-size: 18px;
+            font-weight: 500;
+            line-height: 150%;
+
+            @media only screen and (max-width: 768px) {
+              font-size: 14px;
+            }
+          }
+
+          ul {
+            text-align: center;
+            list-style: disc;
+
+            li {
+              margin: 0 auto;
+              width: fit-content;
+              font-size: 18px;
+              font-weight: 500;
+              line-height: 150%;
+
+              @media only screen and (max-width: 768px) {
+                font-size: 14px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  img {
+    width: 100%;
+  }
+
+  .wp-block-cover {
+    margin-bottom: 70px;
+    padding: 223px 0 35px 0;
+    font-family: anton;
+
+    @media only screen and (max-width: 768px) {
+      margin-bottom: 55px;
+      padding: 112px 0 390px 0;
+      background-image: url("../../images/banner-happy-hour-mob.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    h1 {
+      width: 480px;
+      margin: 0 auto 80px auto;
+      color: #fff;
+      text-shadow: 0px 2.933px 2.933px #240b61;
+      font-size: 67px;
+      line-height: 100%;
+      letter-spacing: 0.67px;
+      text-transform: uppercase;
+
+      @media only screen and (max-width: 768px) {
+        margin: 0 auto 20px auto;
+        width: 100%;
+        font-size: 42.371px;
+        letter-spacing: 0.424px;
+      }
+    }
+
+    h2 {
+      color: #c7a654;
+      font-size: 30px;
+      line-height: 114%;
+      font-weight: 400;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+
+      @media only screen and (max-width: 768px) {
+        font-size: 24px;
+        letter-spacing: 0.242px;
+      }
+    }
+
+    .wp-block-group {
+      margin-bottom: 18px;
+      gap: 15px;
+
+      @media only screen and (max-width: 768px) {
+        margin-bottom: 10px;
+        gap: 10px;
+      }
+    }
+
+    p {
+      margin: 0;
+      padding: 5px 8px;
+      width: 142px;
+      color: #240b61;
+      font-size: 17.893px;
+      line-height: 100%;
+      font-weight: 400;
+      letter-spacing: 0.179px;
+      text-transform: uppercase;
+      text-align: center;
+      border-radius: 18px;
+      background: rgba(239, 232, 255, 0.8);
+      box-shadow: 0px 6px 15px 0px rgba(50, 50, 50, 0.35);
+
+      @media only screen and (max-width: 768px) {
+        width: 120px;
+        font-size: 15.558px;
+        letter-spacing: 0.156px;
+      }
+    }
+
+    img {
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+
+      @media only screen and (max-width: 768px) {
+        display: none;
+      }
+    }
+  }
+
+  .wp-block-group {
+    padding: 0 20px;
+    max-width: 1240px;
+  }
+
+  .wp-block-cover__inner-container {
+    margin: 0;
+    padding: 0 20px;
+    max-width: 1440px;
+  }
+
+  .wp-block-media-text {
+    max-width: 1240px;
+    margin: 0;
+    padding: 0 0 100px 0;
+    gap: 40px;
+
+    @media only screen and (max-width: 768px) {
+      padding: 0 0 54px 0;
+      grid-template-columns: 1fr !important;
+      gap: 0;
+
+      img {
+        display: none;
+      }
+    }
+
+    .wp-block-media-text__content {
+      padding: 0;
+
+      & > p {
+        @media only screen and (max-width: 768px) {
+          display: none;
+        }
+      }
+    }
+
+    h2 {
+      color: #240b61;
+      font-family: anton;
+      font-size: 45px;
+      line-height: 120%;
+      text-transform: uppercase;
+
+      @media only screen and (max-width: 768px) {
+        display: none;
+      }
+    }
+
+    p {
+      margin-bottom: 31px;
+      color: #000;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 160%;
+
+      @media only screen and (max-width: 768px) {
+        margin-bottom: 25px;
+      }
+    }
+  }
+
+  .wp-block-button {
+    @media only screen and (max-width: 768px) {
+      width: 100%;
+    }
+  }
+
+  .wp-block-button__link {
+    position: relative;
+    padding: 12px 73px;
+    font-family: "FixelText-SemiBold";
+    font-size: 20px;
+    line-height: normal;
+    text-transform: capitalize;
+    border-radius: 30px;
+    color: #fafafa;
+    background: #240b61;
+    box-shadow: 0px 6px 15px 0px rgba(50, 50, 50, 0.35);
+    transition: all 0.3s ease-out;
+    overflow: hidden;
+
+    @media only screen and (max-width: 768px) {
+      padding: 12px 23px;
+      width: 100%;
+      font-size: 15px;
+    }
+
+    &::after {
+      content: "1";
+      position: absolute;
+      background: linear-gradient(
+        to right,
+        rgba(255, 255, 255, 0.4) 0%,
+        rgba(255, 255, 255, 0.8) 80%,
+        rgba(128, 186, 232, 0) 80%,
+        rgba(125, 185, 232, 0) 100%
+      );
+      color: transparent;
+      left: 0px;
+      top: 0px;
+      height: 50px;
+      min-width: 286px;
+      animation: slide 2s infinite;
+
+      @media only screen and (max-width: 768px) {
+        min-width: 100%;
+      }
+    }
+
+    @keyframes slide {
+      0% {
+        transform: translateX(-100%);
+      }
+      100% {
+        transform: translateX(100%);
+      }
+    }
+
+    &:hover,
+    &:focus {
+      scale: 1.03;
+    }
+  }
+
+  #footer {
+    margin: 0;
+    padding: 48px 0 42px 0;
+    background-color: rgba(0, 0, 0, 0.8);
+    background-image: none;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    background-image: url("https://klik.solutions/wp-content/uploads/2024/08/happy-hour-footer.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    @media only screen and (max-width: 768px) {
+      padding: 40px 0 34px 0;
+      border-radius: initial;
+      background-image: url("https://klik.solutions/wp-content/uploads/2024/08/happy-hour-footer-mob.png");
+    }
+
+    .happy-hour__wrapper {
+      margin: 0 auto;
+      padding: 0 20px;
+      flex-direction: column;
+      gap: 0;
+
+      & > div {
+        display: flex;
+        gap: 60px;
+        align-items: center;
+
+        @media only screen and (max-width: 768px) {
+          gap: 26px;
+        }
+      }
+
+      & > div > img {
+        margin: -18px 0 0 -35px;
+
+        @media only screen and (max-width: 768px) {
+          margin: -14px 0 0 -10px;
+          width: 87px;
+        }
+      }
+
+      p,
+      a {
+        color: #fff;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 120%;
+
+        @media only screen and (max-width: 768px) {
+          font-size: 15px;
+          text-align: center;
+        }
+      }
+
+      a {
+        text-decoration-line: underline;
+      }
+
+      .happy-hour__socials {
+        display: flex;
+        gap: 30px;
+      }
+
+      .happy-hour__flex {
+        margin: 16px 0 30px 0;
+
+        @media only screen and (max-width: 768px) {
+          margin: 22px 0 36px 0;
+          flex-direction: column-reverse;
+        }
+
+        p {
+          margin-bottom: 8px;
+          color: #f3fbff;
+          font-size: 15px;
+          font-weight: 500;
+          line-height: 150%;
+
+          @media only screen and (max-width: 768px) {
+            text-align: center;
+          }
+        }
+
+        a {
+          color: #f3fbff;
+          font-family: "FixelText-SemiBold";
+          font-size: 25px;
+          line-height: 120%;
+          text-decoration: none;
+          transition: all 0.3s ease-out;
+
+          @media only screen and (max-width: 768px) {
+            img {
+              width: 45px;
+            }
+          }
+
+          &:hover,
+          &:focus {
+            scale: 1.05;
+          }
+        }
+      }
+    }
+  }
+
+  #scroller {
+    display: none !important;
+  }
+
+  .cky-revisit-bottom-left {
+    display: none;
+  }
+
+  .happy-hour-form {
+    &__input {
+      margin-bottom: 25px;
+      position: relative;
+
+      input {
+        width: 100%;
+        padding: 16px 20px;
+        border-radius: 30px;
+        background: #efe8ff;
+        color: #000;
+        font-size: 15px;
+        font-weight: 500;
+        line-height: 160%;
+        border: none;
+        outline: none;
+
+        @media only screen and (max-width: 768px) {
+          padding: 11px 16px;
+        }
+
+        &::placeholder {
+          color: #000;
+        }
+      }
+    }
+
+    &__btn {
+      margin-bottom: 6px;
+      position: relative;
+
+      input {
+        position: relative;
+        padding: 12px 44px;
+        font-family: "FixelText-SemiBold";
+        font-size: 20px;
+        line-height: normal;
+        text-transform: capitalize;
+        border-radius: 30px;
+        color: #fafafa;
+        background: #240b61;
+        box-shadow: 0px 6px 15px 0px rgba(50, 50, 50, 0.35);
+        transition: all 0.3s ease-out;
+        border: none;
+        cursor: pointer;
+
+        @media only screen and (max-width: 768px) {
+          width: 100%;
+          padding: 14px 20px;
+          font-size: 15px;
+        }
+
+        &:hover,
+        &:focus {
+          scale: 1.03;
+        }
+      }
+
+      p {
+        margin: 0;
+      }
+    }
+
+    .wpcf7-not-valid-tip {
+      bottom: -38px;
+      left: 20px;
+      top: auto;
+      color: red;
+      font-size: 13px;
+      line-height: normal;
+      font-weight: 400;
+
+      @media only screen and (max-width: 768px) {
+        bottom: -32px;
+      }
+    }
+
+    .wpcf7-spinner {
+      position: absolute;
+      left: -12px;
+      top: 25%;
+      background-color: #9ca4ab;
+    }
+  }
+}

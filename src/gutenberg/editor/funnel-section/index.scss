@@ -1,0 +1,14 @@
+[data-type="kd/section-funnel"] {
+  .block-editor-inner-blocks {
+    .block-editor-block-list__layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      [data-type="core/button"] {
+        margin: 10px;
+      }
+    }
+  }
+}

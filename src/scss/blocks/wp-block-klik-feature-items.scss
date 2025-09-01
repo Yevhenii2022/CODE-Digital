@@ -1,0 +1,19 @@
+.wp-block-klik-feature-items {
+  .wp-block-klik-feature-item.feature-item {
+    transition: all 0.3s ease-in-out;
+    div {
+      text-align: unset;
+      width: 100%;
+      padding: 0;
+    }
+
+    .wp-block-image {
+      &:hover {
+        transform: none;
+        background: transparent;
+        box-shadow: none;
+        border-radius: 0;
+      }
+    }
+  }
+}

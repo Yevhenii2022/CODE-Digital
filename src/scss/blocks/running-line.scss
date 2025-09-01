@@ -1,0 +1,29 @@
+.running-line-wrapper {
+  overflow: hidden;
+  position: relative;
+
+  &.text-running-line {
+    h4 {
+      color: rgba(33, 33, 43, 0.3);
+      font-size: 55px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 120%; /* 66px */
+      letter-spacing: -1.1px;
+      padding-right: 30px;
+    }
+  }
+
+  .running-line {
+    gap: 10px;
+    @media only screen and (min-width: 2065px) {
+      display: flex;
+      gap: 0;
+      justify-content: center;
+      width: 100% !important;
+    }
+    .wp-block-image {
+      margin-right: 10px;
+    }
+  }
+}

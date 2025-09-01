@@ -1,0 +1,91 @@
+.cutting-edge-form {
+  background-color: #fff;
+  width: 100%;
+  max-width: 436px;
+  padding: 20px;
+  border-radius: 10px;
+  margin-left: auto;
+  h3, label {
+    color: #21212B !important;
+  }
+
+  h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 140%;
+    margin-bottom: 25px;
+  }
+
+  input, select, textarea {
+    border: 1px solid rgba(33, 33, 43, 0.50);
+    &:focus-visible {
+      border: 2px solid rgba(33, 33, 43, 0.50);
+      outline: none;
+    }
+  }
+
+  textarea {
+    height: 80px !important;
+  }
+
+  .row {
+    &.last {
+      p {
+        margin-top: 0;
+      }
+
+      & + p {
+        margin: 0 !important;
+      }
+    }
+  }
+
+  input[type="submit"] {
+    height: 60px;
+  }
+
+  .wpcf7-spinner {
+    position: absolute;
+    left: 50%;
+  }
+
+  @media only screen and (max-width: 768px) {
+    border-radius: 10px;
+    border: 1px solid rgba(33, 33, 43, 0.30);
+    background: #FFF;
+    margin: 50px auto;
+  }
+}
+
+.page-id-22422 .contact-form-big-wrapper {
+  .row {
+    &.full {
+      position: relative;
+      .input-col {
+        width: 100%;
+        select {
+          margin-top: 0;
+
+          & + .wpcf7-not-valid-tip {
+            top: 57px !important;
+          }
+        }
+        &:before {
+          content: url('../../images/svg/simple-write-left-arrow.svg');
+          position: absolute;
+          right: 15px;
+          top: 25%;
+          transform: rotate(-90deg);
+        }
+      }
+    }
+
+    &.last {
+      margin-top: 25px;
+    }
+  }
+
+  .wpcf7-submit {
+    font-size: 18px;
+  }
+}

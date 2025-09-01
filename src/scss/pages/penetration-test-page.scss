@@ -1,0 +1,190 @@
+.penetration-test-cover-block {
+  &.page-first-screen-section.page-first-screen-section-h-c {
+    height: 563px;
+  }
+
+  .is-style-custom-width-1127 {
+    max-width: 1127px !important;
+
+    h1 {
+      line-height: 120%;
+    }
+
+    p {
+      margin: 35px 0;
+      text-align: left;
+    }
+  }
+}
+
+.wp-block-your-theme-number-statistics.numbers-statistic-wrapper {
+  margin-bottom: 100px;
+    div p:last-of-type {
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 160%; /* 28.8px */
+    }
+}
+
+.petenration-test-columns {
+  gap: 30px;
+
+  .wpcf7 {
+    position: sticky;
+    top: 0; /* Adjust this value based on your header's height or any top margin you want */
+    z-index: 100; /* Ensures it stays on top of other content */
+  }
+
+  .wp-block-column {
+    max-width: 560px;
+  }
+
+  h3 {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 140%; /* 33.6px */
+  }
+
+  p, li {
+    font-size: 17px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%; /* 23.8px */
+  }
+
+  .wp-block-group, p{
+    margin-bottom: 25px;
+    margin-left: 0;
+  }
+
+  .wp-block-group {
+    &:last-of-type {
+      border-radius: 5px;
+      border: 1px solid #8DC63F;
+      padding: 20px 30px;
+      gap: 25px;
+
+      .wp-block-buttons, .wp-block-button, .wp-block-button__link {
+        width: 100%;
+      }
+    }
+    p {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.penetration-expert {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 8px;
+  border-radius: 15px;
+  background: #FFF;
+  box-shadow: 0px 9.135px 9.135px 0px rgba(0, 0, 0, 0.05) inset, 57.095px 45.676px 91.352px 0px rgba(0, 0, 0, 0.05);
+
+  .wp-block-image {
+    img {
+      border-radius: 50%;
+      border: 1.5px solid #8DC63F;
+    }
+  }
+
+  p {
+    font-size: 14px;
+    margin: 0;
+    line-height: 160%; /* 22.4px */
+    &:first-of-type {
+      font-weight: 700;
+    }
+    &:nth-of-type(2), &:last-of-type {
+      font-weight: 400;
+    }
+
+    a {
+      color: #8DC63F;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+    }
+  }
+}
+
+.penetration-media-text {
+  gap: 140px;
+  grid-template-columns: 1fr 44% !important;
+  .wp-block-media-text__content {
+    padding: 0 !important;
+  }
+
+  p {
+    margin-bottom: 25px;
+  }
+
+  img {
+    max-width: 350px !important;
+  }
+}
+
+.penetration-test-form {
+  label {
+    color: #000053;
+    font-size: 16px;
+    display: block;
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  input, textarea {
+    &::placeholder {
+      color: rgba(0, 0, 83, 0.40);
+      font-size: 16px;
+      font-weight: 400;
+    }
+  }
+
+  .wpcf7-not-valid-tip {
+    font-size: 13px;
+    top: 0;
+    position: relative;
+  }
+
+  .intl-tel-input {
+    margin: 0;
+    width: 100%;
+  }
+
+  textarea {
+    height: 100px;
+    line-height: 25px;
+    padding-top: 10px;
+  }
+
+  .wpcf7-acceptance .wpcf7-list-item {
+    margin: 0;
+    input {
+      width: 15px;
+      height: 15px;
+      margin: 0;
+    }
+
+    label {
+      margin-bottom: 0;
+    }
+  }
+
+  .wpcf7-submit {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .row {
+    margin-bottom: 20px;
+    p {
+      margin-bottom: 0;
+    }
+  }
+}

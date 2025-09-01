@@ -1,0 +1,45 @@
+.page-id-33027001 {
+    header,
+    #footer {
+      display: none;
+    }
+
+    #footer {
+      margin-top: 0;
+      position: fixed;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+    }
+
+    .wp-block-cover {
+      min-height: 100vh;
+      .wp-block-cover__inner-container {
+        margin-top: 0;
+        p {
+          max-width: 100%;
+          margin: 5px auto;
+        }
+
+        a {
+          color: inherit;
+        }
+
+
+        .wp-block-group-is-layout-flex {
+          @media only screen and (max-width: 500px) {
+            flex-direction: column;
+          }
+          p {
+            margin: 0;
+          }
+          .wp-block-social-links {
+            padding-left: 0;
+            a {
+              font-size: 24px;
+            }
+          }
+        }
+      }
+    }
+}

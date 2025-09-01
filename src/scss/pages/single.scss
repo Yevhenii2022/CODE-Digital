@@ -1,0 +1,792 @@
+.single {
+  //overflow: clip !important;
+
+  .site-content {
+    margin-top: 30px;
+    position: relative;
+    //z-index: -1;
+  }
+
+  &-container {
+    display: flex;
+    gap: 30px;
+  }
+
+  .thumbnail {
+    margin: 30px 0 20px;
+    text-align: center;
+    img {
+      max-width: 100%;
+      border-radius: 20px;
+    }
+  }
+
+  .entry-content {
+    p {
+      font-size: 17px;
+    }
+
+    img {
+      max-width: 100%;
+    }
+  }
+
+  .post-info_flex {
+    gap: 12px;
+
+    .cat {
+      margin-right: 0;
+    }
+  }
+
+  &-casestudies {
+    background-image: url("../../src/images/bg/single-casestudy-bg.jpg") !important;
+    .cat {
+      font-size: 14px;
+      padding: 2px 13px;
+    }
+
+    .thumbnail {
+      height: 370px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+  }
+
+  &-post {
+    background-image: url("../../src/images/bg/single-post-bg.jpg") !important;
+
+    .share-area {
+      &:first-of-type {
+        padding: 15px 15px 0 15px;
+      }
+    }
+  }
+
+  &-ebook {
+    &.category-thank-you-page {
+      h1 {
+        &:before {
+          margin-right: 30px;
+          content: url("../../src/images/svg/checkmark-white-big.svg");
+        }
+      }
+    }
+    .wp-block-column {
+      h3 {
+        margin: 0;
+      }
+    }
+  }
+
+  &:not(single-our-services),
+  &:not(single-proposals) {
+    h1 {
+      text-align: center;
+      margin: 100px 0 30px;
+    }
+
+    img {
+      margin-bottom: 20px;
+    }
+  }
+
+  &-webinar {
+    background-image: url("../../src/images/bg/webinars-bg.jpg");
+    h1 {
+      margin: 30px 0 !important;
+    }
+
+    .container-sm .thumbnail {
+      display: none;
+    }
+
+    .container-sm img {
+      display: block;
+    }
+
+    .single-breadcrumbs {
+      @media only screen and (min-width: 891px) {
+        margin-bottom: 100px;
+      }
+
+      span a {
+        color: $white;
+      }
+    }
+
+    .breadcrumb_last {
+      color: $yellow;
+    }
+
+    &:has(.countdown-timer) {
+      .countdown-timer {
+        width: 100%;
+        margin: 0 0 36px 0;
+        padding: 0 18px;
+
+        @media only screen and (max-width: 768px) {
+          padding: 0;
+        }
+      }
+    }
+
+    .countdowm-timer > div {
+      margin: 0 0 100px 0;
+      padding: 0 18px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+
+      @media only screen and (max-width: 768px) {
+        margin: 0 0 50px 0;
+        padding: 0;
+      }
+
+      .animated {
+        .wrapper {
+          display: flex;
+          flex-direction: column;
+        }
+
+        span {
+          align-self: center;
+        }
+
+        .time {
+          font-family: $secondary-font;
+          font-size: 65px;
+          line-height: 100%;
+
+          @media only screen and (max-width: 768px) {
+            font-size: 35px;
+            line-height: 110%;
+          }
+        }
+
+        .label {
+          font-size: 18px;
+          font-weight: 600;
+          line-height: 140%;
+          text-transform: capitalize;
+        }
+      }
+    }
+
+    .webinar-box {
+      margin: 10px 0 20px 0;
+      display: flex;
+      gap: 218px;
+      justify-content: center;
+      align-items: center;
+
+      @media only screen and (max-width: 768px) {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+
+    .webinar-meta-data {
+      border-radius: 15px;
+      border: 1px solid $white;
+      background: rgba(22, 22, 22, 0.3);
+      backdrop-filter: blur(1px);
+      display: flex;
+      padding: 20px 16px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+      color: $white;
+
+      @media only screen and (max-width: 768px) {
+        padding: 18px 12px;
+        gap: 22px;
+      }
+
+      .reading-time,
+      .publish-date {
+        color: $white;
+        display: flex;
+        align-items: center;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 150%;
+        text-transform: uppercase;
+
+        @media only screen and (max-width: 768px) {
+          font-size: 17px;
+        }
+
+        &:before {
+          filter: invert(0%) sepia(100%) saturate(0%) hue-rotate(277deg)
+            brightness(98%) contrast(104%);
+          width: 24px;
+          height: 24px;
+          display: inline-block;
+          margin: 0;
+        }
+      }
+    }
+    .entry-meta {
+      .publish-date,
+      .reading-time {
+        display: none;
+      }
+    }
+
+    .webinar-calendar {
+      p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 160%;
+      }
+
+      a {
+        padding: 10px 14px;
+        display: flex;
+        justify-content: center;
+        gap: 4px;
+        border-radius: 50px;
+        border: 1px solid $yellow;
+
+        p {
+          margin: 0;
+          color: $yellow;
+          font-size: 14px;
+          font-weight: 500;
+          line-height: 160%; /* 22.4px */
+          text-transform: uppercase;
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: 1005px) {
+    &-container {
+      flex-direction: column-reverse;
+      justify-content: center;
+    }
+
+    .container-sm,
+    .sticky-area {
+      margin: 0 auto;
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .post-info_flex {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+.sticky-area {
+  max-width: 225px;
+
+  &-wrapper {
+    position: sticky;
+    top: 130px;
+    z-index: 100;
+  }
+
+  .a2a_kit {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+  }
+
+  .share-area,
+  .subscribe {
+    border-radius: 20px;
+    border: 1px solid $white;
+    padding: 15px;
+  }
+
+  .share-title {
+    color: $white;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .subscribe {
+    margin-top: 30px;
+    text-align: center;
+    padding: 12px;
+
+    .btn-yellow {
+      margin-top: 15px;
+      color: $secondary-black;
+      text-transform: uppercase;
+    }
+
+    p {
+      margin: 0 0 10px 0;
+    }
+
+    .wpcf7-list-item {
+      margin: 0;
+    }
+
+    .row {
+      text-align: start;
+    }
+
+    .title {
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 140%; /* 25.2px */
+      margin-bottom: 8px;
+    }
+
+    .description {
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 160%; /* 22.4px */
+      color: $secondary-grey;
+    }
+
+    .wpcf7 {
+      input[type="email"],
+      input[type="text"] {
+        border-radius: 8px;
+        border: 1px solid $white;
+        display: flex;
+        height: 45px;
+        padding: 0 5px 0 10px;
+        align-items: center;
+        gap: 10px;
+        align-self: stretch;
+        background: transparent;
+        margin-bottom: 8px;
+        color: $white;
+      }
+
+      input[type="submit"] {
+        border-radius: 50px;
+        background: $yellow;
+        display: flex;
+        height: 45px;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        align-self: stretch;
+        font-family: Roboto;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 160%; /* 22.4px */
+        text-transform: uppercase;
+        outline: none;
+        border: none;
+        width: 100%;
+      }
+    }
+
+    &-webinar {
+      padding: 41px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      .title {
+        margin-bottom: 0 !important;
+        font-size: 26px;
+        line-height: 130%;
+      }
+    }
+
+    &-casestudy {
+      padding: 25px 12px;
+      min-height: 369px;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      .title {
+        font-size: 26px;
+      }
+
+      .description {
+        font-size: 17px;
+      }
+    }
+
+    &-ebook {
+      padding: 45px 12px;
+
+      .title {
+        font-size: 18px;
+        margin-bottom: 8px !important;
+      }
+
+      .description {
+        margin-bottom: 8px;
+      }
+    }
+  }
+}
+
+.container-sm.container-sm-ebook {
+  max-width: 712px !important;
+  margin: 0 auto;
+}
+
+.single-ebook {
+  .single-container {
+    .container {
+      @media only screen and (max-width: 1200px) {
+        padding: 0;
+      }
+    }
+  }
+
+  h1 {
+    font-size: 85px;
+    word-wrap: break-word;
+
+    @media only screen and (max-width: 890px) {
+      font-size: 44px;
+    }
+  }
+
+  form {
+    gap: 20px !important;
+  }
+
+  .ebook-flex {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-direction: row-reverse;
+    align-items: center;
+    @media only screen and (max-width: 890px) {
+      flex-direction: column;
+    }
+  }
+
+  .subscribe-button {
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    a {
+      text-align: center;
+    }
+  }
+
+  .subscribe-ebook {
+    margin-top: 0;
+    padding: 20px 12px;
+    border: 1px solid $white;
+    border-radius: 20px;
+    max-width: 585px;
+    width: 100%;
+
+    @media only screen and (max-width: 1005px) {
+      margin-bottom: 50px;
+    }
+
+    .title {
+      margin-bottom: 8px !important;
+      color: $yellow;
+      text-transform: none;
+    }
+
+    .description {
+      margin-bottom: 8px;
+    }
+  }
+
+  .sticky-area {
+    @media only screen and (max-width: 1005px) {
+      .subscribe-ebook {
+        display: none;
+      }
+    }
+  }
+
+  .container-sm {
+    margin: 0 auto;
+  }
+}
+
+.single-webinar {
+  .subscribe form {
+    gap: 20px;
+  }
+
+  .webinar-inner {
+    margin: 30px 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    @media only screen and (max-width: 1080px) {
+      flex-direction: column-reverse;
+      gap: 30px;
+    }
+
+    .thumbnail {
+      margin: 0;
+      img {
+        margin: 0;
+      }
+    }
+
+    .subscribe-webinar {
+      min-width: 476px;
+      height: 369px;
+      padding: 24px 30px;
+      border-radius: 20px;
+      border: 1px solid $white;
+      background: rgba(22, 22, 22, 0.3);
+
+      @media only screen and (min-width: 769px) and (max-width: 1080px) {
+        margin: 0 auto;
+        width: 476px;
+      }
+
+      @media only screen and (max-width: 768px) {
+        padding: 30px 20px;
+        width: 100%;
+        min-width: 100%;
+        height: 356px;
+      }
+
+      @media only screen and (max-width: 481px) {
+        height: 480px;
+      }
+
+      @media only screen and (max-width: 399px) {
+        height: 506px;
+      }
+
+      @media only screen and (max-width: 364px) {
+        height: 532px;
+      }
+
+      .title {
+        margin-bottom: 22px !important;
+        font-size: 26px;
+        line-height: 130%; /* 33.8px */
+      }
+
+      .description {
+        margin-bottom: 12px;
+        font-size: 18px;
+        line-height: 160%; /* 27.2px */
+        color: $white;
+      }
+
+      & input[type="email"] {
+        padding: 12px 10px;
+      }
+
+      .hs_error_rollup {
+        display: none;
+      }
+    }
+  }
+
+  .container-sm {
+    margin: 30px auto 0;
+
+    .entry-meta {
+      display: none;
+    }
+  }
+}
+
+.blinking-effect {
+  z-index: -1;
+  position: absolute;
+  width: 476px;
+  height: 372px;
+  border: 10px solid $grey;
+  border-radius: 24px;
+  animation: son_outercircle 2s infinite linear;
+
+  @media only screen and (min-width: 520px) and (max-width: 1080px) {
+    display: none;
+  }
+
+  @media only screen and (max-width: 520px) {
+    width: 91%;
+    height: 356px;
+    left: 22px;
+  }
+
+  @media only screen and (max-width: 481px) {
+    height: 480px;
+  }
+
+  @media only screen and (max-width: 440px) {
+    width: 90%;
+    left: 22px;
+  }
+
+  @media only screen and (max-width: 410px) {
+    width: 92%;
+    left: 16px;
+  }
+
+  @media only screen and (max-width: 399px) {
+    height: 506px;
+  }
+
+  @media only screen and (max-width: 364px) {
+    height: 532px;
+  }
+
+  @media only screen and (max-width: 350px) {
+    width: 90%;
+    left: 17px;
+  }
+}
+
+@-webkit-keyframes son_outercircle {
+  0% {
+    transform: scale(1.02);
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.08);
+    opacity: 0;
+  }
+}
+
+// Live q&a session webinar
+.category-live-qa-session,
+.category-webinar-hidden {
+  .single-breadcrumbs {
+    margin-bottom: 0;
+  }
+  .entry-content {
+    display: none;
+  }
+  .hero {
+    margin-top: 0;
+    padding-top: 100px;
+  }
+  .live {
+    .wp-block-column {
+      padding: 20px;
+      .is-layout-flex {
+        p:first-of-type {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          &::before {
+            content: "";
+            display: block;
+            width: 6px;
+            height: 6px;
+            background: #dc1919;
+            border-radius: 50%;
+          }
+        }
+        p {
+          margin: 0;
+          padding: 4px 13px;
+          border-radius: 30px;
+          background: #323232;
+          img {
+            margin: -6px 8px 0 0;
+          }
+        }
+      }
+    }
+  }
+  .event {
+    .wp-block-group {
+      padding: 42px 20px;
+      border-radius: 15px;
+      border: 1px solid #fff;
+      background: rgba(22, 22, 22, 0.3);
+      backdrop-filter: blur(1px);
+
+      strong {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 160%; /* 22.4px */
+      }
+      .wp-block-button {
+        max-width: 100%;
+        .wp-block-button__link {
+          line-height: 42px;
+          padding: 0;
+        }
+      }
+    }
+    .flex-basis {
+      flex-basis: 18%;
+    }
+    h4 {
+      margin: 105px 0 10px 0;
+    }
+    .webinar-inner {
+      margin: 0;
+      .blinking-effect {
+        height: 538px;
+      }
+      .subscribe-webinar {
+        width: 476px;
+        height: 100%;
+        .hbspt-form {
+          span {
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+  @media only screen and (max-width: 1200px) {
+    .event {
+      .flex-basis {
+        flex-basis: 0;
+      }
+      h4 {
+        margin: 30px 0 10px 0;
+      }
+    }
+  }
+  @media only screen and (max-width: 780px) {
+    .event {
+      .webinar-inner {
+        .subscribe-webinar {
+          width: 100%;
+        }
+      }
+    }
+  }
+  @media only screen and (max-width: 473px) {
+    .event {
+      .webinar-inner {
+        .blinking-effect {
+          height: 718px;
+        }
+        .hbspt-form {
+          .hs-company {
+            margin-bottom: 20px;
+          }
+        }
+      }
+    }
+  }
+  @media only screen and (max-width: 370px) {
+    .event {
+      .webinar-inner {
+        .blinking-effect {
+          height: 770px;
+        }
+      }
+    }
+  }
+}
+
+.single-post-item[data-category-slug="webinar-hidden"],
+.load-more-filters-item:has([data-cat-name="Webinar hidden"]) {
+  display: none !important;
+}

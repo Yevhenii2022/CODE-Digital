@@ -1,0 +1,56 @@
+// .countdown-wrapper {
+//   @media only screen and (min-width: 1117px) {
+//     height: 126px;
+//   }
+// }
+
+.countdown-timer {
+  margin: 0 0 36px 12px;
+  width: 52.5%;
+  display: flex;
+  justify-content: space-between;
+
+  @media (min-width: 1116px) and (max-width: 1384px) {
+    width: 440px;
+  }
+
+  @media only screen and (max-width: 768px) {
+    margin: 48px 0 52px 0;
+    width: 100%;
+  }
+
+  .animated {
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    span {
+      align-self: center;
+    }
+
+    .time {
+      font-family: $secondary-font;
+      font-size: 65px;
+      line-height: 100%;
+
+      @media only screen and (max-width: 768px) {
+        font-size: 35px;
+        line-height: 110%;
+      }
+    }
+
+    .label {
+      font-size: 18px;
+      font-weight: 600;
+      line-height: 140%;
+      text-transform: capitalize;
+    }
+  }
+  @media (min-width: 769px) and (max-width: 1025px) {
+    // justify-content: space-around;
+  }
+  @media only screen and (max-width: 768px) {
+    // margin-bottom: 81px !important;
+  }
+}

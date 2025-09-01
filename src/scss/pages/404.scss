@@ -1,0 +1,56 @@
+.error404 {
+  background-image: url('../../src/images/bg-404.jpg') !important;
+  height: 100vh !important;
+
+  footer {
+    display: none;
+  }
+}
+
+.container-404 {
+  display: flex;
+  .content {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: 200px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 90%; /* 180px */
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 0;
+    position: relative;
+    &:before {
+      content: url('../../src/images/png/404.png');
+      position: absolute;
+      top: -100%;
+      left: - 60%;
+    }
+  }
+
+  p {
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 130%; /* 33.8px */
+    text-transform: uppercase;
+  }
+
+  .wp-block-button {
+    margin: 0 auto;
+    width: 290px;
+  }
+  
+  @media only screen and (max-width: 768px) {
+    h1 {
+      font-size: 150px;
+      &:before {
+        transform: scale(0.7);
+        top: -120%;
+      }
+    }
+  }
+}

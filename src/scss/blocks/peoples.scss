@@ -1,0 +1,127 @@
+.peoples {
+  &-block {
+    position: absolute;
+    right: 5%;
+    margin-top: 56px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 37px;
+
+    @media only screen and (max-width: 1115.99px) {
+      display: none;
+    }
+
+    img {
+      position: absolute;
+      z-index: -1;
+    }
+
+    &-item:first-of-type {
+      .peoples-wrapper {
+        padding: 15px 33px;
+      }
+      img {
+        bottom: -20px;
+        right: 102px;
+      }
+    }
+    &-item:nth-of-type(2) {
+      img {
+        bottom: -20px;
+        right: -72px;
+      }
+    }
+  }
+
+  &-wrapper {
+    width: fit-content;
+    padding: 15px 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+    border: 1px solid $white;
+    background: $secondary-black;
+    backdrop-filter: blur(4px);
+
+    .name {
+      text-align: center;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 140%;
+      text-transform: uppercase;
+    }
+
+    .position {
+      text-align: center;
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 150%; /* 25.5px */
+      text-transform: uppercase;
+    }
+  }
+}
+
+.postid-5003362 {
+  .peoples-block {
+    margin-top: 50px;
+    right: 10%;
+
+    @media only screen and (max-width: 1115px) {
+      display: block;
+    }
+
+    @media (min-width: 769px) and (max-width: 965px) {
+      display: none;
+    }
+
+    @media only screen and (max-width: 768px) {
+      position: unset;
+
+      img {
+        margin-top: -60px;
+        width: 100%;
+        position: unset;
+      }
+    }
+
+    &-item:first-of-type {
+      .peoples-wrapper {
+        margin: -155px auto 0 auto;
+        padding: 15px 62px;
+        gap: 20px;
+
+        @media only screen and (max-width: 768px) {
+          margin: -62px auto 0 auto;
+          width: 100%;
+        }
+
+        @media only screen and (max-width: 375px) {
+          padding: 15px 10px;
+        }
+
+        .name {
+          font-family: $secondary-font;
+          font-size: 44px;
+          font-weight: 400;
+          line-height: 130%; /* 57.2px */
+          letter-spacing: 0.88px;
+
+          @media only screen and (max-width: 768px) {
+            font-size: 35px;
+            line-height: 110%; /* 38.5px */
+          }
+        }
+
+        p {
+          margin: 0;
+        }
+      }
+
+      img {
+        bottom: 72px;
+        right: -12px;
+      }
+    }
+  }
+}

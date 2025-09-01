@@ -1,0 +1,13 @@
+[data-type="klik/industries"] {
+  .block-editor-block-list__layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    [data-type="klik/industry"] {
+      width: 45%;
+    }
+  }
+}

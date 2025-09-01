@@ -1,0 +1,75 @@
+ul,
+ol {
+  color: $white;
+  &.is-style-advantages-list-type,
+  &.is-style-disadvantages-list-type,
+  &.is-style-advantages-list-type-yellow,
+  &.is-style-first-advantage-list-type,
+  &.is-style-expanded-list {
+    list-style: none;
+    padding-left: 30px;
+    li {
+      font-size: 17px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 160%; /* 27.2px */
+      position: relative;
+      &:before {
+        position: absolute;
+        content: url("../../src/images/svg/tick-icon.svg");
+        left: -30px;
+        top: 2px;
+      }
+      &:last-of-type {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  &.is-style-expanded-list li {
+    margin-bottom: 25px;
+  }
+
+  &.is-style-first-advantage-list-type {
+    li {
+      &:first-of-type {
+        list-style-image: url("../../src/images/svg/cancel-icon.svg");
+      }
+    }
+  }
+
+  &.is-style-disadvantages-list-type {
+    li{
+      list-style-image: none;
+      margin-bottom: 30px;
+      &:before {
+        content: url("../../src/images/svg/cancel-icon.svg");
+      }
+    }
+  }
+
+  &.is-style-advantages-list-type-yellow {
+    margin: 0;
+    li {
+      &:before {
+        content: url("../../src/images/svg/tick-icon-yellow.svg");
+      }
+    }
+
+    & + p {
+      margin: 0;
+    }
+  }
+
+  .wp-block-button {
+    &:hover {
+      cursor: pointer;
+    }
+  }
+
+  li {
+    a {
+      color: $yellow;
+    }
+  }
+}

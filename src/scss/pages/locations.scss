@@ -1,0 +1,595 @@
+.page-template-page-location-gutenberg {
+  .wp-block-group,
+  .wp-block-columns,
+  .wp-block-cover {
+    h2,
+    h3,
+    h4,
+    p,
+    figcaption {
+      color: #21212b;
+    }
+  }
+  p {
+    font-weight: 400;
+  }
+  @media only screen and (max-width: 980px) {
+    .page-first-screen-section {
+      .wp-block-columns {
+        flex-direction: row;
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .page-first-screen-section {
+      text-align: left;
+      .wp-block-button {
+        margin-top: 30px;
+        width: 100%;
+        a {
+          width: 100%;
+        }
+      }
+      .wpcf7 {
+        display: none;
+      }
+    }
+    h2 {
+      font-size: 34px;
+      font-weight: 700;
+      line-height: 110%; /* 37.4px */
+    }
+  }
+
+  .wp-block-cover {
+    .wp-block-cover__inner-container {
+      h1 {
+        margin-bottom: 30px;
+        color: #fff;
+        font-size: 48px;
+        font-weight: 700;
+        letter-spacing: -0.96px;
+        line-height: 120%;
+        @media only screen and (max-width: 768px) {
+          margin-bottom: 22px;
+          font-size: 42px;
+          font-weight: 700;
+          line-height: 110%;
+          letter-spacing: -0.84px;
+          text-align: left !important;
+        }
+      }
+      h3 {
+        color: #fff;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 140%; /* 33.6px */
+        @media only screen and (max-width: 768px) {
+          font-size: 26px;
+          line-height: 110%; /* 28.6px */
+        }
+      }
+    }
+  }
+
+  .cutting-edge-form {
+    padding: 14px 20px 20px 20px;
+    h4 {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 150%; /* 27px */
+      text-align: center;
+      @media only screen and (max-width: 768px) {
+        margin-bottom: 25px;
+      }
+      span {
+        color: #8dc63f;
+      }
+    }
+    .row {
+      margin-bottom: 36px;
+    }
+    label {
+      margin-bottom: 18px;
+    }
+    input {
+      padding: 0 10px;
+    }
+    textarea {
+      padding-left: 10px;
+    }
+    .acceptance {
+      margin: -12px 0 24px 0;
+    }
+    .wpcf7-acceptance {
+      label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        .wpcf7-list-item-label {
+          margin-top: 2px;
+        }
+      }
+    }
+    @media only screen and (max-width: 767px) {
+      .wpcf7-not-valid-tip {
+        top: 35px;
+      }
+    }
+  }
+  .intl-tel-input {
+    .wpcf7-not-valid-tip {
+      top: 54px !important;
+      font-weight: 400;
+    }
+  }
+  .wpcf7-submit {
+    cursor: pointer;
+    @media only screen and (max-width: 360px) {
+      font-size: 16px;
+    }
+    @media only screen and (max-width: 330px) {
+      font-size: 15px;
+    }
+  }
+  .wpcf7-spinner {
+    margin-top: -42px;
+    left: 25%;
+    @media only screen and (max-width: 1120px) {
+      left: 18%;
+    }
+    @media only screen and (max-width: 1020px) {
+      left: 9.3%;
+    }
+    @media only screen and (max-width: 920px) {
+      left: 0;
+    }
+    @media only screen and (max-width: 767px) {
+      left: 21%;
+    }
+    @media only screen and (max-width: 610px) {
+      left: 14%;
+    }
+    @media only screen and (max-width: 490px) {
+      left: 5%;
+    }
+  }
+  .wpcf7-response-output {
+    display: none;
+  }
+
+  .clutch {
+    margin: 118px auto 48px auto;
+    @media only screen and (max-width: 768px) {
+      margin: 98px auto 36px auto;
+    }
+    h2 {
+      margin: 0;
+    }
+    .is-layout-flex {
+      gap: 48px;
+      justify-content: flex-end;
+      @media only screen and (max-width: 768px) {
+        justify-content: center;
+        gap: 30px;
+      }
+    }
+    .wp-block-group {
+      padding: 0;
+    }
+    .wp-block-column > .wp-block-group {
+      @media only screen and (max-width: 768px) {
+        flex-direction: column;
+      }
+    }
+  }
+
+  .wp-block-klik-running-line {
+    margin-bottom: 118px;
+    @media only screen and (max-width: 768px) {
+      margin-bottom: 100px;
+    }
+  }
+
+  .clutch-package {
+    padding: 50px 0 64px 0 !important;
+    @media only screen and (max-width: 768px) {
+      padding: 50px 0 !important;
+    }
+    .wp-block-columns {
+      margin-top: 46px;
+      @media only screen and (max-width: 768px) {
+        flex-direction: column-reverse;
+        margin-top: 30px;
+        .wp-block-group {
+          padding: 0;
+        }
+        .wp-block-klik-expanded-text {
+          padding: 35px 20px 0 20px;
+        }
+        .is-style-pulsing-green-button {
+          margin-bottom: 35px;
+        }
+      }
+    }
+    .phone-border {
+      max-width: 100%;
+      height: auto;
+      background-image: none;
+      .video-wrapper {
+        max-width: 100%;
+        height: 326px;
+        border-radius: 15px;
+        @media only screen and (max-width: 480px) {
+          margin-top: 100px;
+          height: 200px;
+        }
+        &:after {
+          border-radius: 15px;
+        }
+        video {
+          max-width: 100%;
+          transform: scale(1.1);
+          border-radius: 15px;
+        }
+      }
+    }
+    .phone-video-wrapper {
+      @media only screen and (max-width: 768px) {
+        height: 382px;
+      }
+    }
+  }
+
+  .media-text-local {
+    margin: 120px auto 60px auto;
+    @media only screen and (max-width: 768px) {
+      margin: 98px auto 60px auto;
+    }
+
+    .wp-block-media-text {
+      @media only screen and (max-width: 768px) {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        figure {
+          width: 100%;
+        }
+      }
+    }
+    img {
+      border-radius: 10px;
+    }
+    h2 {
+      margin-bottom: 18px;
+    }
+    .wp-block-media-text {
+      margin: 0 auto;
+    }
+    .wp-block-media-text__content {
+      padding: 0 20px 0 0;
+      @media only screen and (max-width: 768px) {
+        padding: 0;
+      }
+
+      p {
+        margin-bottom: 15px;
+      }
+    }
+    .wp-block-klik-expanded-text {
+      margin: 0;
+      @media only screen and (max-width: 1127px) {
+        padding: 0;
+      }
+      .is-style-button-text {
+        text-align: left;
+        .wp-block-button__link {
+          padding: 0 25px 25px 0;
+          font-weight: 700;
+        }
+      }
+    }
+  }
+
+  .help {
+    margin-top: 135px;
+    padding-bottom: 20px;
+    @media only screen and (max-width: 950px) {
+      .gap-30px {
+        gap: 10px;
+        justify-content: center;
+      }
+    }
+    @media only screen and (max-width: 768px) {
+      margin-top: 98px;
+    }
+    h2 {
+      margin-bottom: 0;
+    }
+    h3 {
+      margin-bottom: 16px;
+      font-size: 24px;
+      font-weight: 700;
+      line-height: 140%; /* 33.6px */
+      @media only screen and (max-width: 768px) {
+        text-align: center;
+      }
+    }
+    h4 {
+      font-size: 18px;
+      font-weight: 700;
+      @media only screen and (max-width: 768px) {
+        margin-bottom: -26px;
+      }
+    }
+    p {
+      margin: 0;
+      width: 99%;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      color: #21212b;
+      font-weight: 400;
+      line-height: 160%; /* 22.4px */
+    }
+    .wp-block-columns {
+      gap: 8px;
+      @media only screen and (max-width: 1240px) {
+        .wp-block-group {
+          .wp-block-group {
+            padding: 0;
+          }
+        }
+      }
+      @media only screen and (max-width: 768px) {
+        gap: 27px;
+        .wp-block-group {
+          padding: 0;
+        }
+      }
+    }
+    .wp-block-column:first-of-type {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      @media only screen and (max-width: 768px) {
+        gap: 34px;
+      }
+      img {
+        margin-top: 3px;
+        width: 16px;
+        height: 16px;
+      }
+    }
+    .wp-block-column:last-of-type {
+      @media only screen and (max-width: 768px) {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 40px;
+      }
+    }
+    figcaption {
+      margin-bottom: 36px;
+      display: flex !important;
+      justify-content: center;
+      font-size: 16px;
+      gap: 10px;
+      text-align: center;
+      @media only screen and (max-width: 768px) {
+        margin: 12px 0 0 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+      }
+    }
+    .padding {
+      padding: 0;
+      .wp-block-group {
+        padding: 0;
+      }
+    }
+  }
+
+  .wp-block-klik-industries {
+    margin-bottom: 50px;
+    p {
+      font-weight: 600;
+    }
+    @media only screen and (max-width: 768px) {
+      .section-industries {
+        margin-top: 74px;
+        .title {
+          margin: 0;
+        }
+        .industries-wrapper-item {
+          height: 180px;
+          @media only screen and (max-width: 361px) {
+            padding: 20px;
+            .button-text-with-link {
+              bottom: 20px;
+            }
+          }
+        }
+      }
+      .btn__button-green {
+        min-width: 100%;
+      }
+    }
+    h3 {
+      margin: 0 0 25px 0;
+    }
+    .industries-wrapper {
+      justify-content: flex-end;
+      margin: 0;
+      @media only screen and (max-width: 1242px) {
+        justify-content: center;
+      }
+    }
+  }
+  .text-running-line {
+    margin-bottom: 4px;
+  }
+
+  .contacts {
+    margin: 112px auto 70px auto;
+    @media only screen and (max-width: 768px) {
+      margin: 98px auto 50px auto;
+      .wp-block-group {
+        padding: 0;
+      }
+    }
+    p {
+      font-weight: 600;
+    }
+    .is-vertical {
+      p {
+        margin: 0;
+      }
+    }
+
+    h2 {
+      margin-bottom: 25px;
+    }
+    a {
+      color: #21212b;
+      text-decoration: none;
+    }
+    img {
+      margin-right: 4px;
+    }
+    iframe {
+      height: 300px;
+      border-radius: 15px;
+      @media only screen and (max-width: 460px) {
+        height: 184px;
+      }
+    }
+  }
+
+  .other-locations {
+    @media only screen and (max-width: 950px) {
+      padding: 0 20px 100px 20px;
+    }
+    & > img {
+      margin: 0 auto;
+      width: 718px;
+      @media only screen and (max-width: 950px) {
+        width: 100%;
+        left: auto;
+      }
+    }
+    & > .wp-block-cover__inner-container {
+      margin-top: -100px;
+      @media only screen and (max-width: 950px) {
+        margin-top: 66px;
+        .wp-block-group {
+          padding: 0;
+        }
+        .wp-block-button {
+          margin: 0;
+        }
+      }
+    }
+    h2 {
+      margin-bottom: 25px;
+      @media only screen and (max-width: 768px) {
+        margin-bottom: 30px;
+      }
+      @media only screen and (max-width: 348px) {
+        font-size: 30px;
+      }
+    }
+    .wp-block-columns {
+      .wp-block-cover {
+        min-height: 270px;
+        .wp-block-cover__inner-container {
+          margin-top: 0;
+        }
+        .is-vertical {
+          height: 234px;
+        }
+        img,
+        span {
+          transition: all 0.5s ease-in-out;
+        }
+        a {
+          padding: 10px 15px 5px 2px;
+          display: flex;
+          gap: 17px;
+
+          &:after {
+            margin-top: 2px;
+            content: "";
+            display: inline-block;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='25' fill='none'%3E%3Cpath fill='%238DC63F' d='M13.277 3.035a.979.979 0 0 0 0 1.384l7.136 7.135H1.25a.978.978 0 1 0 0 1.957h19.163l-7.136 7.135a.978.978 0 1 0 1.384 1.384l8.805-8.805a.978.978 0 0 0 0-1.385l-8.805-8.805a.98.98 0 0 0-1.384 0Z'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            width: 24px;
+            height: 25px;
+            transition: all 0.5s ease-in-out;
+          }
+        }
+
+        &:hover {
+          img {
+            scale: 1.1;
+          }
+          a {
+            &:after {
+              transform: rotate(315deg);
+            }
+          }
+          span {
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+  }
+
+  .cloud-services {
+    .wp-block-media-text {
+      margin: 0;
+      @media only screen and (max-width: 1127px) {
+        padding: 0;
+      }
+      @media only screen and (max-width: 768px) {
+        display: flex;
+        flex-direction: column-reverse;
+      }
+      .wp-block-media-text__content {
+        padding: 0 0 0 27px;
+        @media only screen and (max-width: 768px) {
+          padding: 0;
+        }
+      }
+    }
+    h2 {
+      margin-bottom: 18px;
+    }
+    h4 {
+      margin-bottom: 8px;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    ul {
+      margin-bottom: 16px;
+      padding-left: 20px;
+      font-weight: 400;
+    }
+    li {
+      color: #21212b;
+    }
+    p {
+      margin-bottom: 16px;
+    }
+    figure {
+      width: 100%;
+      @media only screen and (max-width: 768px) {
+        margin-top: 12px;
+      }
+    }
+  }
+}

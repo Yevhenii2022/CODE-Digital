@@ -1,0 +1,22 @@
+[data-type="kd/team-items"] {
+  .block-editor-inner-blocks {
+    .block-editor-block-list__layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  }
+}
+
+[data-type="kd/team-item"] {
+  .block-editor-inner-blocks {
+    .block-editor-block-list__layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      flex-direction: column;
+    }
+  }
+}

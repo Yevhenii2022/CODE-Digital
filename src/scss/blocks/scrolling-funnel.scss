@@ -1,0 +1,232 @@
+.scrolling-funnel {
+  position: relative;
+  .container {
+    max-width: 378px;
+    margin: 0 auto;
+    margin-top: -70px;
+
+    .leads {
+      position: relative;
+      height: 150px;
+      overflow: hidden;
+      img {
+        position: absolute;
+        &:nth-of-type(1) {
+          left: 20px;
+          top: 1px;
+          transform: scale(0.9);
+        }
+        &:nth-of-type(2) {
+          left: 15%;
+          bottom: 5px;
+        }
+        &:nth-of-type(3) {
+          top: 44px;
+          left: 30%;
+          transform: scale(0.9);
+        }
+        &:nth-of-type(4) {
+          top: 53%;
+          left: 45%;
+          transform: scale(0.7);
+        }
+        &:nth-of-type(5) {
+          top: 30px;
+          left: 58%;
+        }
+        &:nth-of-type(6) {
+          top: 56%;
+          left: 69%;
+          transform: scale(0.8);
+        }
+        &:nth-of-type(7) {
+          top: 6px;
+          left: 76%;
+          transform: scale(0.9);
+        }
+      }
+    }
+
+    .coins {
+      position: relative;
+      height: 214px;
+      overflow: hidden;
+      img {
+        position: absolute;
+
+        &:nth-of-type(1) {
+          left: 39%;
+          top: 11px;
+          transform: scale(0.8);
+        }
+
+        &:nth-of-type(2) {
+          left: 35%;
+          top: 31%;
+          transform: scale(0.7);
+        }
+
+        &:nth-of-type(3) {
+          top: 32%;
+          left: 52%;
+        }
+
+        &:nth-of-type(4) {
+          top: 59%;
+          left: 45%;
+          transform: scale(0.6);
+        }
+      }
+    }
+
+    @media only screen and (max-width: 768px) {
+      margin-top: 0;
+
+      img {
+        max-width: 100%;
+      }
+
+      .leads {
+        height: 144px;
+        img {
+          position: absolute;
+          &:nth-of-type(1) {
+            left: 10px;
+            top: 21px;
+            transform: scale(0.8) !important;
+          }
+          &:nth-of-type(2) {
+            left: 22%;
+            bottom: 1px;
+            transform: scale(0.9) !important;
+          }
+          &:nth-of-type(3) {
+            top: 15%;
+            left: 31%;
+            transform: scale(0.8) !important;
+          }
+          &:nth-of-type(4) {
+            bottom: 0;
+            left: 44%;
+            transform: scale(0.6) !important;
+          }
+          &:nth-of-type(5) {
+            top: 16px;
+            left: 58%;
+            transform: scale(0.9) !important;
+          }
+          &:nth-of-type(6) {
+            top: 56%;
+            left: 62%;
+            transform: scale(0.7) !important;
+          }
+          &:nth-of-type(7) {
+            top: 38px;
+            left: 79%;
+            right: 10%;
+            transform: scale(0.8) !important;
+          }
+        }
+      }
+
+      .coins {
+        height: 207px;
+
+        img {
+          &:nth-of-type(1) {
+            left: 38%;
+            top: 13px;
+            transform: scale(0.75);
+          }
+
+          &:nth-of-type(2) {
+            left: 34.5%;
+            transform: scale(0.65);
+          }
+
+          &:nth-of-type(3) {
+            transform: scale(0.9);
+          }
+
+          &:nth-of-type(4) {
+            top: 56%;
+            transform: scale(0.5);
+          }
+        }
+      }
+    }
+  }
+}
+
+.running-line {
+  position: absolute;
+  top: 30%;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid $white;
+  border-bottom: 1px solid $white;
+  background: rgba(22, 22, 22, 0.75);
+  backdrop-filter: blur(5px);
+
+  p {
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 130%; /* 33.8px */
+    text-transform: uppercase;
+
+    @media only screen and (max-width: 768px) {
+      margin-bottom: 36px;
+      font-size: 20px;
+    }
+  }
+
+  &_wrapper {
+    display: flex;
+    gap: 30px;
+    position: relative;
+    margin-left: 30px;
+    justify-content: center;
+
+    .wp-block-button {
+      height: 72px;
+      width: 100%;
+      min-width: max-content;
+      padding: 0 10px;
+    }
+
+    figure.wp-block-image {
+      min-width: 285px;
+      max-width: 285px;
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .running-line_wrapper {
+      min-width: 1200px;
+    }
+  }
+}
+
+.container-full-width {
+  .running-line {
+    position: relative;
+    top: 0;
+    left: 0;
+    border: none;
+    background: none;
+    backdrop-filter: none;
+  }
+
+  &-bg {
+    .running-line {
+      padding: 20px 0;
+      border-top: 1px solid $white;
+      border-bottom: 1px solid $white;
+      background: rgba(22, 22, 22, 0.75);
+      backdrop-filter: blur(5px);
+    }
+  }
+}

@@ -1,0 +1,247 @@
+.footer {
+  margin-top: 150px;
+  padding: 28px 0;
+  border-top: 1px solid $grey;
+  background: $secondary-black;
+
+  .current-menu-item a {
+    color: $yellow !important;
+  }
+  .logo {
+    img {
+      margin-top: 4px;
+    }
+  }
+  &-top {
+    margin-bottom: 19px;
+    gap: 53px;
+
+    .col {
+      max-width: 250px;
+    }
+
+    &_form {
+      p {
+        &.title {
+          margin: 12px 0 2px;
+        }
+        &.description {
+          max-width: 308px;
+          color: $secondary-grey;
+          font-size: 14px;
+          margin-bottom: 6px;
+        }
+      }
+
+      .wpcf7-form {
+        p {
+          margin-bottom: 0;
+        }
+      }
+    }
+
+    &_menus {
+      width: 100%;
+      justify-content: space-between;
+      gap: 10px;
+      .footer-menu {
+        margin: 0;
+        list-style: none;
+        padding-left: 0;
+
+        li {
+          a {
+            font-size: 17px;
+            font-style: normal;
+            line-height: 150%; /* 25.5px */
+            color: $white;
+            display: block;
+            margin-bottom: 16px;
+
+            &:hover {
+              color: $yellow;
+            }
+          }
+        }
+      }
+
+      .col-title {
+        font-size: 17px;
+        font-weight: 500;
+        line-height: 150%; /* 25.5px */
+        text-transform: uppercase;
+        margin-bottom: 10px;
+        color: #fff !important;
+      }
+
+      .section-line,
+      .section-line a {
+        color: $yellow;
+        max-width: 300px;
+        margin-bottom: 16px;
+      }
+    }
+  }
+
+  &-bottom {
+    justify-content: space-between;
+    .flex {
+      align-items: center;
+      gap: 30px;
+    }
+    .social-navs {
+      gap: 20px;
+    }
+    a,
+    p {
+      margin: 0;
+      font-size: 14px;
+      color: $secondary-grey;
+    }
+
+    a:hover {
+      color: $yellow;
+    }
+
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+  }
+
+  .wpcf7-form {
+    max-width: 314px;
+    position: relative;
+
+    .form-acceptance {
+      display: none;
+    }
+
+    &:hover,
+    &:focus {
+      .form-acceptance {
+        display: flex;
+      }
+    }
+
+    .wpcf7-not-valid-tip {
+      font-size: 13px;
+    }
+
+    input[type='email'] {
+      margin-bottom: 10px;
+      border-radius: 8px;
+      border: 1px solid $white;
+      display: flex;
+      height: 55px;
+      padding: 30px 5px 30px 20px;
+      align-items: center;
+      gap: 10px;
+      align-self: stretch;
+      background: transparent;
+      outline: none;
+      color: $white;
+      &::placeholder {
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 160%; /* 22.4px */
+      }
+      &:hover {
+        border: 1px solid $yellow;
+      }
+    }
+
+    .wpcf7-submit {
+      background-image: url('../../src/images/svg/right-arrow-black.svg');
+      background-repeat: no-repeat;
+      background-size: 50%;
+      background-position: center;
+      border-radius: 8px;
+      background-color: $yellow;
+      display: flex;
+      width: 45px;
+      height: 51px;
+      padding: 10px;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      position: absolute;
+      top: 5px;
+      right: 5px;
+      border: none;
+      font-size: 0;
+      &:hover {
+        background-color: $white;
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    padding: 50px 0 25px 0;
+
+    .logo {
+      img {
+        margin: 0;
+        width: 140px;
+      }
+    }
+
+    .footer-top {
+      gap: 0;
+    }
+    .footer-top,
+    .footer-top_menus {
+      flex-direction: column;
+    }
+
+    .footer-top_menus {
+      margin: 50px 0 12px 0;
+      gap: 26px;
+    }
+
+    .footer-bottom,
+    .footer-bottom .flex:not(.social-navs) {
+      flex-direction: column-reverse;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .social-navs {
+      margin-bottom: 16px;
+    }
+
+    ul {
+      padding-left: 0;
+    }
+  }
+
+  @media only screen and (max-width: 480px) {
+    .wpcf7-form {
+      max-width: 100%;
+      input[type='email'] {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.page-id-608 {
+  .footer {
+    margin-top: 0;
+  }
+
+  #scrollWrapper {
+    display: none;
+  }
+}
+
+.postid-5003328,
+.postid-5003362 {
+  .footer {
+    @media only screen and (max-width: 768px) {
+      margin-top: 100px;
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[data-type='kd/peoples'] {
+	.block-editor-inner-blocks {
+		.block-editor-block-list__layout {
+			display: flex;
+			gap: 20px;
+			img {
+				width: 350px;
+				height: 280px;
+			}
+		}
+	}
+}

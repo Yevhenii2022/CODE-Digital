@@ -1,0 +1,95 @@
+.load-more-posts {
+  margin-top: 100px;
+  position: relative;
+  &_cat {
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+
+    .load-more-filters-item {
+      display: flex;
+      padding: 4px 13px;
+      align-items: flex-start;
+      gap: 10px;
+      border-radius: 30px;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 160%; /* 28.8px */
+      opacity: 0.5;
+      background-color: $secondary-grey;
+
+      &[data-post-type="klik-academy"] {
+        background-color: $blue;
+
+        a {
+          color: $white !important;
+        }
+      }
+
+      &[data-post-type="casestudies"],
+      &[data-post-type="portfolios"] {
+        background-color: transparent;
+        border: 1px solid $secondary-grey;
+
+        a {
+          color: $white !important;
+        }
+      }
+
+      &[data-post-type="webinar"] {
+        background-color: $yellow;
+      }
+
+      &[data-post-type="ebook"] {
+        background-color: transparent;
+        border: 1px solid $yellow;
+
+        a {
+          color: $yellow !important;
+        }
+      }
+
+      a {
+        color: $secondary-black !important;
+      }
+
+      &:hover,
+      &.active {
+        opacity: 1;
+      }
+    }
+  }
+
+  .load-more-posts__loader {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 100%;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    &.loading {
+      display: flex;
+    }
+  }
+
+  #currentCat {
+    text-align: center;
+  }
+
+  #showAllPosts {
+    margin: 30px auto 0;
+    height: 72px;
+  }
+
+  @media (max-width: 768px) {
+    margin-top: 30px;
+    .load-more-posts_cat {
+      justify-content: center;
+    }
+  }
+}

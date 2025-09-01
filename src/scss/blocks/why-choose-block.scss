@@ -1,0 +1,76 @@
+.wp-block-kd-why-choose-items {
+  h2 {
+    text-align: center;
+  }
+
+  .why-choose-block {
+    justify-content: space-between;
+
+    .why-choose-item {
+      width: calc((100%/4) - 50px);
+      position: relative;
+
+      &:after {
+        content: '';
+        width: 1px;
+        height: 127px;
+        background: #5A5A5A;
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+      }
+
+      &:last-of-type:after {
+        content: none;
+      }
+    }
+
+    .title, .description {
+      font-style: normal;
+      font-weight: 400;
+    }
+
+    .title {
+      font-family: 'paro-regularregular', sans-serif;
+      font-size: 100px;
+      line-height: 90%; /* 90px */
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .description {
+      font-size: 18px;
+      line-height: 160%; /* 28.8px */
+    }
+  }
+  
+  @media only screen and (max-width: 768px) {
+     .why-choose-block {
+       flex-direction: column;
+
+       .why-choose-item {
+         width: 100%;
+         text-align: center;
+         border-bottom: 1px solid $grey;
+         padding-top: 30px;
+         .description {
+           margin-bottom: 30px;
+         }
+
+         &:after {
+           content: none;
+         }
+
+         &:first-of-type {
+           padding-top: 0;
+         }
+
+         &:last-of-type {
+           border-bottom: none;
+         }
+       }
+     }
+  }
+}

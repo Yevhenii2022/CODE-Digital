@@ -1,0 +1,71 @@
+.phone-video-wrapper {
+  width: 100%;
+  max-width: 585px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  box-shadow: 0px 20px 100px 0px rgba(37, 37, 196, 0.5);
+  .phone-border {
+    width: 100%;
+    max-width: 100%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: auto;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+
+    .video-wrapper {
+      height: 350px;
+      max-width: 100%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border-radius: 20px;
+      @media only screen and (max-width: 1200px) {
+        height: 100%;
+      }
+
+      &:after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: block;
+        border-radius: 20px;
+        background: rgba(22, 22, 22, 0.6);
+        width: 100%;
+        height: 100%;
+      }
+
+      &:before {
+        content: '';
+        background-image: url('../../src/images/svg/yellow-play.svg');
+        background-size: cover;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 54px;
+        height: 54px;
+        z-index: 1;
+        @media only screen and (max-width: 768px) {
+          width: 35px;
+          height: 35px;
+        }
+      }
+    }
+
+    video {
+      width: 100%;
+      max-width: 100%;
+      border-radius: 20px;
+      transform: scale(1.1);
+    }
+  }
+}

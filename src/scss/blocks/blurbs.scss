@@ -1,0 +1,159 @@
+.wp-block-klik-blurbs {
+  margin: 35px auto;
+  width: 100%;
+
+  .section-simple-3-blurbs {
+    .blurb {
+      max-width: 338px;
+    }
+  }
+
+  .section-simple-4-blurbs {
+    justify-content: center !important;
+    gap: 30px;
+    .blurb {
+      max-width: 259px;
+
+      .image {
+        border-radius: 20px;
+        overflow: hidden;
+      }
+
+      .content {
+        background-color: transparent !important;
+        border-radius: 20px !important;
+        color: #fff;
+        padding: 20px !important;
+
+        &-desc {
+          text-align: left;
+        }
+      }
+
+      &:hover {
+        .content {
+          background-color: rgba(0, 0, 83, 0.4) !important;
+        }
+      }
+    }
+  }
+
+  .section-simple-4-blurbs, .section-simple-3-blurbs {
+    margin: 35px 0;
+    .blurb.overlay-design .content {
+      width: 100%;
+
+      .content-description {
+        opacity: 0;
+        transition: opacity 0.5s;
+        &:hover {
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  h2 {
+    font-size: 24px !important;
+  }
+}
+
+.section-wrapper-1127 {
+  &.section-simple-3-blurbs, &.section-simple-4-blurbs {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    margin: 0 auto;
+
+    .blurb {
+      //width: 30%;
+
+      &.overlay-design {
+        position: relative;
+        margin-bottom: 50px;
+
+        .content {
+          position: absolute;
+          top: 0;
+          padding: 35px;
+          background-color: rgba(0, 0, 83, 0.4);
+          height: 100%;
+          border-radius: 10px;
+          transition: opacity 0.3s ease-in-out;
+
+          h2 {
+            margin: 110px 0 25px 0;
+            color: #fff;
+            text-align: center;
+            transition: all 0.3s ease-in-out;
+          }
+
+          p {
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+          }
+
+          &:hover {
+            background-color: rgba(0, 0, 83, 0.8);
+
+            h2 {
+              margin: 0 0 15px 0;
+              text-align: left;
+            }
+
+            p {
+              opacity: 1;
+            }
+          }
+
+          a.learn-more-btn {
+            display: none;
+          }
+        }
+
+        .image,
+        .image img {
+          height: 100%;
+        }
+      }
+
+      .content {
+        > a:first-child {
+          text-decoration: none;
+        }
+
+        a.learn-more-btn {
+          text-decoration: none;
+          font-weight: 800;
+          margin: 25px 0 0 0;
+          display: inline-block;
+          color: #96c123;
+          font-size: 20px;
+        }
+      }
+    }
+  }
+
+  &.section-features.homepage {
+    padding: 85px 0 40px 0;
+  }
+}
+
+// ToDo: need to refactor
+.page-template-page-country-location .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-btn,
+.page-template-page-country-location .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-desc,
+.page-id-10012 .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-btn,
+.page-id-10012 .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-desc,
+.new-why .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-btn,
+.new-why .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-desc,
+.new-why .section-wrapper-1127.section-simple-4-blurbs .blurb.overlay-design .content:hover .content-desc,
+.page-id-106 .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-btn,
+.page-id-106 .section-wrapper-1127.section-simple-3-blurbs .blurb.overlay-design .content:hover .content-desc {
+  opacity: 1;
+}
+
+.new-why .section-wrapper-1127.section-simple-4-blurbs .blurb.overlay-design .content:hover .content-desc {
+  line-height: 26px;
+}

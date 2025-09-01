@@ -1,0 +1,595 @@
+.home {
+  #scrollWrapper {
+    display: none;
+  }
+  .convert-leads {
+    padding: 0 30px 0 50px;
+    position: absolute;
+    top: 368px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    img {
+      width: 294px;
+    }
+    @media only screen and (max-width: 1240px) {
+      padding: 0 10px 0 20px;
+    }
+    @media only screen and (max-width: 768px) {
+      padding: 0 10px 20px 20px;
+      position: initial;
+      transform: none;
+      figure {
+        img {
+          width: 162px;
+        }
+      }
+    }
+  }
+
+  // &.page-id-10247 {
+  //   .page-first-screen-section {
+  //     z-index: 1;
+  //     position: relative;
+  //     background: rgb(4, 4, 56);
+  //     background: linear-gradient(
+  //       90deg,
+  //       rgba(4, 4, 56, 1) 0%,
+  //       rgba(6, 11, 66, 1) 26%,
+  //       rgba(9, 36, 103, 1) 48%,
+  //       rgba(6, 11, 66, 1) 76%,
+  //       rgba(4, 4, 56, 1) 100%
+  //     );
+  //     .page-first-screen-wrapper {
+  //       #video-content {
+  //         position: absolute;
+  //         left: 0;
+  //         top: 0;
+  //         width: 100%;
+  //         height: 100%;
+  //         background-image: url('../video/home-video.mp4');
+  //         z-index: 0;
+  //       }
+
+  //       .home-bg-video {
+  //         position: absolute;
+  //         left: 0;
+  //         top: 0;
+  //         max-height: 850px;
+  //         overflow: hidden;
+  //         z-index: -1;
+  //         width: 100%;
+
+  //         video {
+  //           width: 100%;
+  //         }
+
+  //         @media only screen and (max-width: 1024px) {
+  //           height: 100%;
+  //           video {
+  //             object-fit: cover;
+  //             height: 100%;
+  //           }
+  //         }
+  //       }
+
+  //       .page-first-screen-content {
+  //         display: flex;
+  //         justify-content: space-between;
+  //         margin-top: 0;
+  //         height: 100%;
+
+  //         p {
+  //           max-width: 548px !important;
+  //         }
+
+  //         .page-first-screen-content-left,
+  //         .page-first-screen-content-right {
+  //           flex: 1;
+  //         }
+
+  //         .page-first-screen-content-left {
+  //           display: flex;
+  //           flex-direction: column;
+  //           justify-content: center;
+  //         }
+
+  //         .page-first-screen-content-right {
+  //           padding-top: 91px;
+  //           padding-left: 70px;
+  //           .awards {
+  //             position: relative;
+  //             margin: 0 auto;
+  //             .award {
+  //               display: flex;
+  //               align-items: center;
+  //               justify-content: center;
+  //               width: 143px;
+  //               height: 143px;
+  //               background-color: #fff;
+  //               border-radius: 50%;
+  //               transition: all 0.3s ease-in-out;
+
+  //               &:hover {
+  //                 transform: scale(1.1);
+  //               }
+
+  //               &-inc-5000 {
+  //                 img {
+  //                   max-width: 97px;
+  //                 }
+  //               }
+  //             }
+  //           }
+  //         }
+  //       }
+  //     }
+  //   }
+
+  //   @media only screen and (min-width: 1274px) {
+  //     .page-first-screen-section,
+  //     .page-first-screen-section .home-bg-video {
+  //       height: 840px !important;
+  //       max-height: 840px !important;
+
+  //       .page-first-screen-content-left {
+  //         margin-top: -100px;
+  //       }
+
+  //       .awards {
+  //         width: 100%;
+  //         max-width: 286px;
+
+  //         .award {
+  //           &:nth-of-type(2),
+  //           &:nth-of-type(3) {
+  //             margin-left: auto;
+  //           }
+
+  //           &:nth-of-type(2),
+  //           &:last-of-type {
+  //             margin-top: -20px;
+  //           }
+
+  //           &:nth-of-type(3) {
+  //             margin-top: 40px;
+  //           }
+  //         }
+  //       }
+  //     }
+  //   }
+
+  //   @media only screen and (max-width: 1273px) {
+  //     .page-first-screen-section,
+  //     .page-first-screen-section .home-bg-video {
+  //       height: 680px !important;
+  //       max-height: 680px !important;
+  //       .page-first-screen-content-left {
+  //         align-items: flex-start;
+  //         justify-content: flex-start !important;
+  //         margin-top: 111px;
+  //       }
+  //       .page-first-screen-content-right {
+  //         padding-top: 40px !important;
+  //         padding-left: 0 !important;
+  //         align-items: flex-start;
+  //         justify-content: flex-start;
+  //         margin-top: 111px;
+  //         .awards {
+  //           width: 100%;
+  //           max-width: 270px;
+  //           display: flex;
+  //           flex-wrap: wrap;
+  //           gap: 30px;
+  //           .award {
+  //             width: 120px !important;
+  //             height: 120px !important;
+
+  //             img {
+  //               max-width: 80px;
+  //               max-height: 80px;
+  //             }
+  //           }
+  //         }
+  //       }
+  //     }
+  //   }
+
+  //   @media (max-width: 1024px) {
+  //     .page-first-screen-content {
+  //       margin: 115px 0 0;
+  //       padding: 0 20px;
+
+  //       .green-button-a button {
+  //         margin: 0;
+  //       }
+  //     }
+
+  //     .page-first-screen-content p {
+  //       text-align: left;
+  //       margin: 0 auto 30px;
+  //     }
+
+  //     .button-group {
+  //       text-align: center;
+  //     }
+  //   }
+
+  //   @media only screen and (max-width: 768px) {
+  //     .page-first-screen-section {
+  //       height: 100% !important;
+  //       max-height: 100% !important;
+
+  //       .page-first-screen-wrapper {
+  //         position: relative;
+  //         margin-top: -210px;
+  //         padding-top: 100px;
+  //         padding-bottom: 40px;
+  //       }
+
+  //       .page-first-screen-content-left {
+  //         .green-button-a {
+  //           margin: 0 auto;
+  //         }
+  //       }
+
+  //       .page-first-screen-content-right {
+  //         margin-top: 0;
+  //         padding-top: 0 !important;
+  //       }
+
+  //       .home-bg-video {
+  //         height: 100% !important;
+  //         max-height: 100% !important;
+  //       }
+
+  //       .page-first-screen-content {
+  //         flex-direction: column;
+  //         gap: 30px;
+
+  //         .h1 {
+  //           font-size: 44px !important;
+  //         }
+  //         p {
+  //           text-align: center;
+  //         }
+  //       }
+  //     }
+  //   }
+
+  //   @media only screen and (max-width: 350px) {
+  //     .page-first-screen-content-right img {
+  //       max-width: 335px;
+  //     }
+  //   }
+
+  //   //Gutenberg editor
+  //   .about {
+  //     margin-top: 134px;
+  //     @media only screen and (max-width: 768px) {
+  //       margin-top: 98px;
+  //     }
+
+  //     .wp-block-group {
+  //       padding: 0;
+  //     }
+
+  //     h2 {
+  //       margin-bottom: 16px;
+  //       @media only screen and (max-width: 768px) {
+  //         margin-bottom: 33px;
+  //       }
+  //     }
+
+  //     .wp-block-columns {
+  //       gap: 16px;
+  //       @media only screen and (max-width: 768px) {
+  //         gap: 40px;
+  //       }
+  //     }
+
+  //     @media only screen and (max-width: 768px) {
+  //       .gap-30px {
+  //         gap: 10px;
+  //       }
+  //     }
+
+  //     figcaption {
+  //       margin: 15px 0 0 0;
+  //       display: flex;
+  //       justify-content: center;
+  //       gap: 10px;
+
+  //       @media only screen and (max-width: 768px) {
+  //         flex-direction: column;
+  //         align-items: center;
+  //         gap: 4px;
+  //       }
+
+  //       strong {
+  //         font-size: 16px;
+  //         font-weight: 700;
+  //         line-height: normal;
+  //       }
+  //     }
+  //   }
+
+  //   .numbers-statistic-wrapper {
+  //     margin: 62px auto;
+  //     @media only screen and (max-width: 1160px) {
+  //       padding: 0 20px;
+  //     }
+  //   }
+
+  //   .section-support {
+  //     margin-top: 120px;
+  //     padding: 50px;
+  //     @media only screen and (max-width: 768px) {
+  //       margin-top: 100px;
+  //       padding: 38px 0;
+  //     }
+
+  //     p {
+  //       font-size: 48px;
+  //       font-weight: 700;
+  //       letter-spacing: -0.96px;
+  //       @media only screen and (max-width: 768px) {
+  //         font-size: 34px;
+  //         line-height: 110%; /* 37.4px */
+  //       }
+  //     }
+  //     span {
+  //       font-size: 18px;
+  //       font-weight: 400;
+  //       @media only screen and (max-width: 768px) {
+  //         display: flex;
+  //         font-size: 14px;
+  //         margin-bottom: 30px;
+  //       }
+  //     }
+  //   }
+
+  //   .blurb.overlay-design {
+  //     @media only screen and (max-width: 768px) {
+  //       margin-bottom: 0;
+  //     }
+  //   }
+  //   .wp-block-klik-blurbs {
+  //     @media only screen and (max-width: 768px) {
+  //       margin: 35px auto 50px auto;
+  //     }
+  //   }
+
+  //   .video-popup-block__youtube {
+  //     display: flex;
+  //     justify-content: center;
+  //     @media only screen and (max-width: 768px) {
+  //       img {
+  //         width: 100%;
+  //       }
+  //     }
+  //   }
+
+  //   .klik-holdings {
+  //     padding: 125px 14px 120px 14px;
+
+  //     .wp-block-cover__inner-container {
+  //       margin: 0;
+  //     }
+
+  //     p {
+  //       max-width: 100%;
+  //     }
+
+  //     @media only screen and (max-width: 768px) {
+  //       padding: 88px 20px 90px 20px;
+
+  //       h2 {
+  //         font-size: 34px;
+  //         line-height: 110%; /* 37.4px */
+  //       }
+
+  //       p {
+  //         font-size: 14px;
+  //         text-align: start !important;
+  //         line-height: 160%;
+  //       }
+
+  //       .wp-block-gallery {
+  //         align-items: center;
+  //         flex-direction: column;
+  //       }
+
+  //       figure {
+  //         min-width: 212px;
+  //         width: auto !important;
+  //       }
+  //     }
+  //   }
+
+  //   .wp-block-klik-expanded-text {
+  //     max-width: 900px;
+  //     padding: 0;
+
+  //     h2 {
+  //       line-height: 120%;
+  //     }
+
+  //     @media only screen and (max-width: 768px) {
+  //       margin: 100px auto;
+  //     }
+  //   }
+
+  //   .subscribe {
+  //     @media only screen and (max-width: 768px) {
+  //       padding: 0;
+  //     }
+  //     & > .wp-block-cover__inner-container {
+  //       margin-top: 80px;
+
+  //       @media only screen and (max-width: 768px) {
+  //         margin-top: 35px;
+  //       }
+  //     }
+
+  //     h2 {
+  //       margin-top: 6px;
+  //       line-height: 120%; /* 57.6px */
+  //       letter-spacing: -0.96px;
+
+  //       @media only screen and (max-width: 768px) {
+  //         padding: 0 20px;
+  //         font-size: 36px !important;
+  //         text-align: center;
+  //       }
+  //     }
+
+  //     .wp-block-columns {
+  //       .wp-block-column:nth-of-type(2) {
+  //         padding: 0;
+  //       }
+  //       .wp-block-column:nth-of-type(1) {
+  //         p {
+  //           margin: 20px 0 0 0;
+  //           font-size: 20px;
+  //           font-weight: 400;
+  //           line-height: 160%; /* 32px */
+  //           @media only screen and (max-width: 768px) {
+  //             padding: 0 20px;
+  //             font-size: 18px;
+  //           }
+  //         }
+  //       }
+  //     }
+
+  //     .form-col {
+  //       margin: 0 auto;
+  //       max-width: 100%;
+
+  //       p {
+  //         margin: 0;
+  //       }
+
+  //       @media only screen and (max-width: 768px) {
+  //         .row.captcha {
+  //           margin: 0;
+  //         }
+  //       }
+
+  //       .wpcf7-submit {
+  //         font-size: 18px;
+  //       }
+
+  //       .wpcf7-spinner {
+  //         top: -40px;
+  //       }
+
+  //       .wpcf7-response-output {
+  //         display: none;
+  //       }
+
+  //       .wpcf7-not-valid-tip {
+  //         font-size: 15px;
+  //       }
+  //     }
+  //   }
+
+  //   .faq-block-wrapper {
+  //     .faq-a {
+  //       padding: 20px 14px 20px 0;
+  //       background: transparent;
+  //     }
+  //   }
+
+  //   .wp-block-group:has(.faq-block-wrapper) {
+  //     .wp-block-group.is-style-custom-width-1127 {
+  //       padding: 0;
+  //     }
+
+  //     .feature-p {
+  //       letter-spacing: 4px;
+  //     }
+  //     @media only screen and (max-width: 768px) {
+  //       margin-top: 92px !important;
+
+  //       .feature-p {
+  //         margin-bottom: 15px;
+  //         font-size: 18px;
+  //       }
+
+  //       .faq-h {
+  //         margin: 30px 0;
+  //         font-size: 16px;
+  //         line-height: normal;
+  //         &::after {
+  //           top: -12px;
+  //         }
+  //       }
+
+  //       .faq-a {
+  //         padding: 0 14px 0 0;
+  //       }
+  //     }
+  //   }
+
+  //   .wp-block-group:has(.wp-block-cb-carousel) {
+  //     margin-bottom: 188px;
+  //     @media only screen and (max-width: 768px) {
+  //       margin-bottom: 160px;
+  //     }
+
+  //     .wp-block-cb-carousel {
+  //       height: fit-content;
+
+  //       .slick-track {
+  //         display: flex;
+  //         align-items: center;
+  //       }
+
+  //       ul.slick-dots {
+  //         bottom: -70px;
+  //         padding-inline-start: 0;
+
+  //         li {
+  //           display: inline-block;
+
+  //           @media only screen and (max-width: 390px) {
+  //             width: 16px;
+  //             height: 16px;
+  //           }
+
+  //           button {
+  //             width: 1px;
+  //             height: 1px;
+  //             display: inline-block;
+
+  //             @media only screen and (max-width: 390px) {
+  //               margin-left: 3px;
+  //             }
+
+  //             &:before {
+  //               top: 6px;
+  //               font-size: 12.5px;
+  //             }
+  //           }
+  //         }
+  //       }
+  //     }
+
+  //     @media only screen and (max-width: 768px) {
+  //       h4 {
+  //         font-size: 18px !important;
+  //         line-height: normal;
+  //       }
+  //     }
+  //   }
+
+  //   @media only screen and (max-width: 857px) {
+  //     .section-industries {
+  //       .industries-wrapper {
+  //         margin: 0;
+  //       }
+  //     }
+  //   }
+  // }
+}

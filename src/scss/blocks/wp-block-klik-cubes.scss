@@ -1,0 +1,65 @@
+.wp-block-klik-cubes {
+  &.section-cubes-horizontal {
+    .cubes-wrapper {
+      align-items: flex-start;
+      top: -60px;
+    }
+    .wp-block-klik-cube-item.cube {
+      background: #000053;
+      width: 327px;
+      min-height: 290px;
+      margin: 10px;
+      padding: 55px 30px 20px 30px;
+      color: white;
+
+      .wp-block-klik-expanded-text {
+        padding: 0;
+      }
+
+      h2 {
+        padding: 0;
+      }
+    }
+  }
+
+  &.section-cubes-green {
+    .wp-block-klik-cube-item.cube {
+      background-color: #8dc63f;
+    }
+  }
+  .wp-block-klik-cube-item.cube {
+    width: 100%;
+    max-width: 740px;
+    padding: 0;
+    background: rgba(0, 0, 83, 0.85);
+
+    .wp-block-klik-expanded-text{
+      margin: 0 0 15px;
+      padding: 16px 32px 0;
+      p {
+        padding: 0;
+      }
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      padding: 35px 32px;
+    }
+
+    p {
+      padding: 16px 32px 17px;
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    .wp-block-klik-cube-item.cube {
+      max-width: 100%;
+      width: 90%;
+      margin: 0 auto 30px;
+
+      h1, h2, h3, h4, h5, h6 {
+        font-size: 30px;
+        text-align: center;
+      }
+    }
+  }
+}

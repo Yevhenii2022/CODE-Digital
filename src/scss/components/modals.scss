@@ -1,0 +1,17 @@
+.modal {
+  &-chatbot .modal-inner{
+    padding: 0;
+    height: 600px;
+    width: 415px;
+    margin: 0 auto;
+
+    .close-modal {
+      top: 9px;
+    }
+
+    @media only screen and (max-width: 425px) {
+      width: 100%;
+      max-width: 415px;
+    }
+  }
+}

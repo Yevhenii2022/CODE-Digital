@@ -1,0 +1,148 @@
+.post-query {
+   &.template_big-first-preview, &.template_upcoming-webinar, &.template_latest-webinars {
+      display: flex;
+      gap: 30px;
+      .single-post-item {
+        &:first-of-type {
+          max-width: 70%;
+          width: 100%;
+          .post-title {
+            font-size: 26px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 100%; /* 33.8px */
+            text-transform: uppercase;
+            height: 100%;
+          }
+
+          .item-img {
+            height: 411px;
+            width: 784px;
+            max-width: 100%;
+            max-height: 100%;
+          }
+
+          .description {
+            display: none;
+          }
+        }
+        .item-subtitle {
+          display: none;
+        }
+
+        .description {
+          display: none;
+        }
+      }
+
+      .post-title {
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 2; /* number of lines to show */
+        line-clamp: 2;
+        -webkit-box-orient: vertical;
+      }
+
+     .samples {
+       .single-post-item {
+         max-width: 386px;
+         border-bottom: 1px solid #5A5A5A;
+         .post-title {
+           font-size: 18px !important;
+           font-style: normal;
+           font-weight: 600 !important;
+           line-height: 140%;
+           text-transform: none !important;
+         }
+         &:last-of-type {
+           border-bottom: none;
+         }
+         .item-img {
+           display: none;
+         }
+       }
+     }
+     
+     @media only screen and (max-width: 768px) {
+       flex-direction: column;
+       align-items: center;
+
+       .single-post-item:first-of-type {
+         max-width: 335px;
+
+         .item-img {
+           width: 335px;
+           height: 236.062px;
+         }
+       }
+
+       .samples {
+         width: 100%;
+       }
+     }
+   }
+
+  &.template_default, &.template_default-without-title, &.template_simple-webinar-block {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    .publish-date {
+      display: none;
+    }
+  }
+
+  &.template_default-without-title {
+    .item-subtitle {
+      display: none;
+    }
+  }
+
+  &.template_upcoming-webinar {
+    flex-direction: column;
+    align-items: center;
+
+    .reading-time {
+      display: none;
+    }
+  }
+
+  &.template_simple-webinar-block {
+    .publish-date {
+      display: none;
+    }
+  }
+
+  &.template_latest-webinars {
+    .publish-date {
+      display: none;
+    }
+
+    @media only screen and (max-width: 768px) {
+      .single-post-item:first-of-type .description {
+        display: block !important;
+      }
+
+      .samples .single-post-item:first-of-type .description {
+        display: none !important;
+      }
+    }
+  }
+
+  //&.template_default {
+  //  .description {
+  //    display: none;
+  //  }
+  //}
+
+  .description {
+    margin-top: 16px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* number of lines to show */
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+}

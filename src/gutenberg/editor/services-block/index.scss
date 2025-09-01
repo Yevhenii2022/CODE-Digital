@@ -1,0 +1,19 @@
+[data-type="kd/services-items"] {
+  .block-editor-inner-blocks {
+    .block-editor-block-list__layout {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      [data-type="core/button"] {
+        margin: 10px;
+      }
+    }
+  }
+}
+
+[data-type="kd/service-item"] {
+  max-width: 30%;
+}

@@ -1,0 +1,218 @@
+/* roboto-regular - latin */
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: local(''), url('../../src/fonts/roboto-v30-latin-regular.woff2') format('woff2'),
+		/* Chrome 26+, Opera 23+, Firefox 39+ */ url('../../src/fonts/roboto-v30-latin-regular.woff')
+			format('woff');
+	/* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+/* roboto-700 - latin */
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: local(''), url('../../src/fonts/roboto-v30-latin-700.woff2') format('woff2'),
+		/* Chrome 26+, Opera 23+, Firefox 39+ */ url('../../src/fonts/roboto-v30-latin-700.woff')
+			format('woff');
+	/* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+@font-face {
+	font-family: 'Roboto';
+	font-style: normal;
+	font-weight: 500;
+	font-display: swap;
+	src: local(''), url('../../src/fonts/roboto-v30-latin-500.woff2') format('woff2'),
+		/* Chrome 26+, Opera 23+, Firefox 39+ */ url('../../src/fonts/roboto-v30-latin-500.woff')
+			format('woff');
+	/* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+@font-face {
+	font-family: 'paro-regularregular';
+	src: url('../../src/fonts/paro-regular-webfont.woff2') format('woff2'),
+		url('../../src/fonts/paro-regular-webfont.woff') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	font-display: swap;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: 'paro-regularregular', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span {
+	color: $white;
+}
+
+h1 {
+	font-size: 120px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 90%; /* 108px */
+	letter-spacing: 2.4px;
+	text-transform: uppercase;
+
+	@media only screen and (max-width: 768px) {
+		font-size: 54px;
+		font-weight: 400;
+		line-height: 100%; /* 54px */
+	}
+
+	&.referral-heading {
+		line-height: 80%;
+		.inline-tag {
+			font-size: 85px;
+
+			@media only screen and (max-width: 768px) {
+				font-size: inherit;
+			}
+		}
+
+		& + p {
+			max-width: 65%;
+		}
+	}
+}
+
+h2 {
+	font-size: 85px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 100%; /* 85px */
+	letter-spacing: 1.7px;
+	text-transform: uppercase;
+	margin-bottom: 30px;
+
+	&.heading-large {
+		font-size: 120px;
+	}
+
+	@media only screen and (max-width: 768px) {
+		font-size: 44px;
+
+		&.heading-large {
+			font-size: 54px;
+		}
+	}
+}
+
+h3 {
+	font-size: 65px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 100%; /* 65px */
+	text-transform: uppercase;
+}
+
+h4 {
+	font-size: 44px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 130%; /* 57.2px */
+	letter-spacing: 0.88px;
+	text-transform: uppercase;
+	margin: 55px 0 0;
+}
+
+h5 {
+	font-size: 35px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 100%; /* 65px */
+	text-transform: uppercase;
+}
+
+p {
+	font-family: Roboto, sans-serif;
+	font-size: 18px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 160%; /* 28.8px */
+
+	&.paragraph-lh-130 {
+		line-height: 130%;
+	}
+
+	a {
+		color: $yellow;
+		&:after {
+			content: '';
+			width: 0;
+			border-bottom: 1px solid #ffe60b;
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			transition: all 0.2s ease-out;
+		}
+	}
+}
+
+.custom-roboto-font {
+	font-family: Roboto, sans-serif;
+}
+
+.wp-block-heading {
+	&.has-text-align-center {
+		.inline-tag {
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			justify-content: center;
+		}
+	}
+
+	@media only screen and (max-width: 768px) {
+		&.has-text-align-center {
+			.inline-tag {
+				flex-direction: column;
+				gap: 15px;
+
+				img {
+					border-radius: 8px;
+					border: 1px solid $white;
+				}
+			}
+		}
+	}
+}
+
+.text-sticky-right {
+	display: block;
+	margin-left: -30px;
+}
+
+.border-yellow {
+	width: fit-content;
+	padding: 0 80px;
+	display: block;
+	color: $yellow;
+	text-align: center;
+	border-radius: 50px;
+	border: 2px solid $yellow;
+
+	@media only screen and (max-width: 768px) {
+		padding: 0 25px;
+	}
+}
+
+.text-yellow {
+	color: $yellow;
+}

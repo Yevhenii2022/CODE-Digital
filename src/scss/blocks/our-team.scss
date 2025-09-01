@@ -1,0 +1,57 @@
+.wp-block-klik-team-items {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 35px;
+
+  .team-item {
+    display: flex;
+    width: 100%;
+    max-width: 259px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    border-radius: 15px;
+    background: #FFF;
+    box-shadow: 0 9.135px 9.135px 0 rgba(0, 0, 0, 0.05) inset, 57.095px 45.676px 91.352px 0 rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease-in-out;
+
+    &:hover {
+      transform: scale(1.2);
+    }
+
+    .wp-block-image {
+      max-width: 214px;
+    }
+
+    p {
+      line-height: 100%;
+      margin-bottom: 0;
+      &:first-of-type {
+        font-weight: 700;
+      }
+      &.bio {
+        line-height: 160%; /* 25.671px */
+        font-weight: 400;
+      }
+    }
+
+    .linkedin {
+      color:#8DC63F;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 14px; /* 100% */
+      letter-spacing: -0.28px;
+      text-decoration-line: underline;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      &:before {
+        content: url('../../images/svg/linkedin-icon-green.svg');
+      }
+    }
+  }
+}

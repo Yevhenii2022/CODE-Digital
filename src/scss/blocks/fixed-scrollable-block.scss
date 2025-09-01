@@ -1,0 +1,134 @@
+.wp-block-kd-fixed-scrollable-block {
+	position: relative;
+	background-image: url('../../src/images/fixed-block-background.jpg');
+	background-size: cover;
+	background-repeat: no-repeat;
+	padding-top: 50px !important;
+
+	h2 {
+		text-align: center;
+		margin-top: 100px;
+	}
+
+	p.description {
+		text-align: center;
+		max-width: 818.92px;
+		width: 100%;
+		margin: 0 auto;
+	}
+
+	.scrollable-block-container {
+		position: relative;
+		min-height: 100vh;
+		height: 100vh;
+	}
+
+	@media only screen and (max-width: 1200px) {
+		.scrollable-block-container {
+			height: auto;
+			min-height: auto;
+		}
+	}
+}
+
+.wp-block-kd-fixed-scrollable-block-item-container {
+	position: absolute;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	width: 100%;
+
+	.wp-block-kd-fixed-scrollable-block-item {
+		border-radius: 20px;
+		border: 1px solid #fff;
+		padding: 30px;
+		width: 100%;
+	}
+
+	.wp-block-columns {
+		.wp-block-column {
+			border-radius: initial;
+			border: 0;
+			padding: 0;
+			backdrop-filter: unset;
+			background: transparent;
+
+			h2 {
+				color: $yellow;
+				font-size: 100px;
+				font-style: normal;
+				font-weight: 400;
+				line-height: 90%; /* 90px */
+				letter-spacing: 2px;
+				margin-top: 0;
+				margin-bottom: 15px;
+			}
+
+			h4 {
+				margin-top: 0;
+				margin-bottom: 25px;
+			}
+
+			p:not(:last-of-type) {
+				margin-bottom: 25px;
+			}
+
+			.wp-block-group:not(:first-of-type) {
+				margin-top: 55px;
+			}
+		}
+	}
+
+	.wp-block-buttons {
+		margin-top: 35px;
+	}
+
+	@media only screen and (max-width: 1200px) {
+		position: relative;
+		top: 0;
+		margin-top: 35px;
+		height: auto;
+
+		h2 {
+			margin-top: 35px;
+			opacity: 1 !important;
+		}
+
+		h4 {
+			text-align: center;
+		}
+
+		.wp-block-columns {
+			.wp-block-column {
+				h2 {
+					font-size: 60px;
+				}
+
+				h4 {
+					font-size: 35px;
+				}
+			}
+		}
+	}
+}
+
+.postid-5003362 {
+	.scrollable-block {
+		margin-top: 55px;
+		padding: 0 !important;
+
+		@media only screen and (max-width: 768px) {
+			margin-top: 26px;
+		}
+
+		h2 {
+			margin: 0 auto 30px auto;
+
+			@media only screen and (max-width: 768px) {
+				margin: 50px auto 25px auto;
+			}
+		}
+	}
+}

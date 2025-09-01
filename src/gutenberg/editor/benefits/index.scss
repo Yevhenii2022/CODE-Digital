@@ -1,0 +1,15 @@
+[data-type="klik/benefits"] {
+  .block-editor-block-list__layout {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px; /* Adjust the gap as needed */
+  }
+}
+
+[data-type="klik/benefit-item"] {
+  padding: 15px;
+  .content {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+}

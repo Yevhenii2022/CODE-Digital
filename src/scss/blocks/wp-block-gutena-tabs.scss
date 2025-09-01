@@ -1,0 +1,92 @@
+.wp-block-gutena-tabs {
+  display: none;
+
+  &.is-style-desktop-visible {
+    display: flex;
+
+    .gutena-tabs-tab {
+      display: flex;
+      justify-content: space-between;
+
+      @media only screen and (max-width: 768px) {
+        display: inline-block;
+      }
+    }
+  }
+
+  .wp-block-table {
+    display: table !important;
+  }
+
+  @media only screen and (max-width: 768px) {
+    display: block;
+  }
+
+  .gutena-tabs-tab {
+    display: inline-block;
+    overflow: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    white-space: nowrap;
+
+    .gutena-tab-title {
+      background: transparent !important;
+      color: rgba(255, 255, 255, 0.5) !important;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 150%;
+      text-transform: uppercase;
+      border: none;
+      padding: 0;
+      display: inline-block;
+      margin-right: 30px;
+
+      &.active {
+        color: $yellow !important;
+        border-bottom: 1px solid $yellow !important;
+        background: none;
+        border-radius: 0;
+      }
+    }
+  }
+
+  .gutena-tabs-content {
+    .wp-block-gutena-tab {
+      background: transparent;
+      padding: 0;
+      margin-top: 30px;
+
+      h3 {
+        margin-bottom: 15px !important;
+      }
+
+      h4 {
+        margin-top: 30px;
+      }
+
+      .wp-block-table {
+        width: 100%;
+        overflow: hidden;
+        margin-right: 0;
+
+        table {
+          min-width: auto;
+
+          tbody {
+            tr {
+              td {
+                padding: 15px;
+              }
+            }
+          }
+        }
+
+        img {
+          margin-bottom: 0;
+          margin-right: 15px;
+        }
+      }
+    }
+  }
+}

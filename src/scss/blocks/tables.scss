@@ -1,0 +1,328 @@
+.wp-block-table {
+
+  &.show-first-three {
+    tbody {
+      tr {
+        &:nth-child(-n + 2) {
+          display: table-row;
+        }
+      }
+    }
+  }
+
+    &:not(.show-first-three) {
+      tbody {
+        tr {
+
+          &:nth-child(-n + 4) {
+            display: table-row;
+          }
+        }
+    }
+  }
+
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    min-width: 350px;
+    thead {
+      tr {
+        background: rgba(22, 22, 22, 0.3);
+        // backdrop-filter: blur(4px);
+        th,
+        td {
+          border-right: 1px solid $white;
+          border-bottom: 1px solid $white;
+          padding: 5px;
+
+          &:first-child {
+            border-left: 1px solid $white;
+          }
+        }
+
+        th {
+          border-top: 1px solid $white;
+          font-size: 20px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 150%; /* 25.5px */
+          color: $white;
+          padding: 20px 30px;
+
+          &:first-child {
+            border-right: none;
+            border-top-left-radius: 20px;
+            text-align: left;
+          }
+
+          &:last-child {
+            border-left: none;
+            border-top-right-radius: 20px;
+            text-align: center;
+          }
+        }
+      }
+    }
+    tbody {
+      tr {
+        background: rgba(22, 22, 22, 0.3);
+        backdrop-filter: blur(4px);
+        display: none;
+        //&:nth-child(-n + 4) {
+        //  display: table-row;
+        //}
+        th,
+        td {
+          padding: 20px 30px;
+          border: 1px solid $secondary-light-black;
+          font-size: 17px;
+          color: $white;
+        }
+
+        td {
+          &:first-of-type {
+            max-width: 438px;
+          }
+          .has-inline-color {
+            font-size: 26px;
+            font-weight: 600;
+          }
+        }
+
+        .inline-tag {
+          display: flex;
+          align-items: flex-start;
+          gap: 12px;
+          line-height: 160%;
+          img {
+            margin: 0 !important;
+          }
+          mark {
+            font-size: 17px !important;
+          }
+        }
+      }
+    }
+  }
+
+  &.is-style-advantage-table {
+    table {
+      thead {
+        tr {
+          th:nth-of-type(2) {
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            border: 2px solid $yellow;
+            border-bottom: 1px solid $yellow;
+          }
+        }
+      }
+
+      tbody {
+        td {
+          &:nth-of-type(2),
+          &:last-of-type {
+            width: 437px;
+            min-width: 437px;
+            padding: 20px 30px 20px 55px;
+            position: relative;
+            line-height: 160%;
+            vertical-align: top;
+            &:after {
+              content: url("../../src/images/svg/tick-icon.svg");
+              position: absolute;
+              top: 20px;
+              left: 20px;
+            }
+
+            img {
+              margin-right: 12px;
+            }
+          }
+
+          &:last-of-type {
+            color: $secondary-grey;
+            &:after {
+              content: url("../../src/images/svg/cancel-icon.svg");
+            }
+          }
+        }
+        tr {
+          &:last-of-type,
+          &:nth-of-type(2) {
+            td {
+              &:nth-of-type(2) {
+                border-bottom: 2px solid $yellow;
+              }
+            }
+          }
+        }
+      }
+
+      tbody {
+        td {
+          &:nth-of-type(2) {
+            border-left: 2px solid $yellow;
+            border-right: 2px solid $yellow;
+            &:after {
+              content: url("../../src/images/svg/tick-icon-yellow.svg");
+            }
+          }
+        }
+      }
+    }
+  }
+
+  &.is-style-pricing-table {
+    table {
+      thead,
+      tbody {
+        tr {
+          th:nth-of-type(3),
+          td:nth-of-type(3) {
+            background: #1e1e1e;
+          }
+        }
+      }
+    }
+  }
+
+  &.is-style-pricing-table-2 {
+    table {
+      thead,
+      tbody {
+        tr {
+          th {
+            font-size: 17px;
+            text-align: center;
+            &:first-of-type {
+              text-align: center;
+            }
+          }
+          th:nth-of-type(2),
+          td:nth-of-type(2) {
+            background: #1e1e1e;
+          }
+
+          td {
+            width: 33% !important;
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          display: none;
+          &:nth-child(-n + 3) {
+            display: table-row !important;
+          }
+
+          &:first-of-type {
+            td {
+              text-align: center;
+            }
+          }
+        }
+      }
+    }
+
+    @media only screen and (max-width: 769px) {
+      thead,
+      tbody {
+        tr {
+          th {
+            min-width: 200px;
+          }
+        }
+      }
+    }
+  }
+
+  &.is-style-pricing-table-3 {
+    thead {
+      tr {
+        th {
+          text-align: center;
+          &:first-of-type {
+            text-align: left;
+          }
+        }
+      }
+    }
+    tbody {
+      tr {
+        &:first-of-type {
+          td {
+            text-align: center !important;
+            &:first-of-type {
+              text-align: left !important;
+            }
+          }
+        }
+        td {
+          font-size: 14px;
+          line-height: 160%;
+          &:first-of-type {
+            width: 40%;
+            font-size: 18px;
+          }
+          width: 20%;
+          img {
+            display: block;
+            margin: 0 auto;
+          }
+        }
+      }
+    }
+  }
+
+  @media only screen and (max-width: 768px) {
+    display: none !important;
+    overflow-x: auto;
+    margin-right: -20px;
+  }
+}
+
+.home {
+  .gutena-tab-block-6c02f0-da {
+    .wp-block-table {
+      table {
+        @media only screen and (max-width: 769px) {
+          th {
+            border: 1px solid $yellow;
+          }
+
+          td {
+            border-left: 1px solid $yellow;
+            border-right: 1px solid $yellow;
+          }
+
+          tbody {
+            tr {
+              &:last-of-type,
+              &:nth-of-type(4) {
+                td {
+                  border-bottom: 1px solid $yellow;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .wp-block-table {
+    table {
+      tbody {
+        tr {
+          display: none;
+          &:nth-child(-n + 2) {
+            display: table-row;
+          }
+        }
+      }
+    }
+  }
+}

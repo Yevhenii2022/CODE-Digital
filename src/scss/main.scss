@@ -1,0 +1,51 @@
+// base styles
+@import "base/_variables";
+@import "base/_reset";
+@import "base/_typography";
+@import "base/_utilities";
+
+// Gutenberg blocks
+@import "blocks/scrolling-funnel";
+@import "blocks/section-hero";
+@import "blocks/services-block-wrapper";
+@import "blocks/other";
+@import "blocks/why-choose-block";
+@import "blocks/faq-block";
+@import "blocks/tables";
+@import "blocks/media-text";
+@import "blocks/post-query";
+@import "blocks/load-more-posts";
+@import "blocks/wp-block-gutena-tabs";
+@import "blocks/fixed-scrollable-block";
+@import "blocks/peoples";
+@import "blocks/countdown-timer";
+@import "blocks/portfolio";
+@import "blocks/gallery";
+@import "blocks/wp-block-columns";
+@import "blocks/clutch";
+@import "blocks/phone-video-wrapper";
+@import "blocks/cover";
+@import "blocks/wp-block-list";
+@import "blocks/overlapping-cards";
+@import "blocks/wp-block-kd-swiper-slider";
+
+// components
+@import "components/_buttons";
+@import "components/_forms";
+@import "components/_modals";
+@import "components/single-post-item";
+@import "components/tts_play_button";
+
+// layout
+@import "layout/_header";
+@import "layout/_footer";
+@import "layout/_grid";
+
+//pages
+@import "pages/404";
+@import "pages/single";
+@import "pages/home";
+@import "pages/portfolios";
+
+// Other
+@import "common";

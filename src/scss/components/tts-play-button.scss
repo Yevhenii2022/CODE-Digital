@@ -1,0 +1,42 @@
+.ks-blog-post-audio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 10px;
+  background: #8DC63F;
+  padding: 15px 20px;
+  margin-bottom: 25px;
+
+  h4 {
+    color: #000053;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 160%;
+    margin: 0;
+  }
+
+  .tts_play_button {
+    width: 200px;
+  }
+}
+
+//#tts__listent_content_2 span {
+//  font-weight: 600;
+//  font-family: Gilroy;
+//  font-size: 16px;
+//  line-height: 160%;
+//}
+//
+//#tts__listent_content_2.tts__listent_content {
+//  height: 35px !important;
+//}
+//
+//#tts__listent_content_2[title="Text To Audio : Pause"] svg,
+//#tts__listent_content_2.tts__listent_content[title="Text To Audio : Pause"]:hover svg{
+//  display: none !important;
+//}
+//
+//#tts__listent_content_2[title="Text To Audio : Pause"]:before {
+//  content: url("https://klik.solutions/wp-content/uploads/2024/10/Vector.svg");
+//  margin-right: 4px;
+//}

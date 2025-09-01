@@ -1,0 +1,80 @@
+[data-type="kd/clutch"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; }
+
+[data-type="klik/expanded-visible-text"], [data-type="klik/expanded-hidden-text"] {
+  border: 1px solid #000053;
+  padding: 15px; }
+  [data-type="klik/expanded-visible-text"] h2:first-of-type, [data-type="klik/expanded-hidden-text"] h2:first-of-type {
+    text-align: center; }
+
+[data-type="kd/section-funnel"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; }
+  [data-type="kd/section-funnel"] .block-editor-inner-blocks .block-editor-block-list__layout [data-type="core/button"] {
+    margin: 10px; }
+
+[data-type="kd/team-items"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; }
+
+[data-type="kd/team-item"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  flex-direction: column; }
+
+[data-type='kd/portfolio-items'] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  gap: 10px; }
+
+[data-type='kd/peoples'] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  gap: 20px; }
+  [data-type='kd/peoples'] .block-editor-inner-blocks .block-editor-block-list__layout img {
+    width: 350px;
+    height: 280px; }
+
+[data-type="kd/running-line"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap; }
+
+[data-type="kd/services-items"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px; }
+  [data-type="kd/services-items"] .block-editor-inner-blocks .block-editor-block-list__layout [data-type="core/button"] {
+    margin: 10px; }
+
+[data-type="kd/service-item"] {
+  max-width: 30%; }
+
+[data-type="kd/why-choose-items"] .block-editor-inner-blocks .block-editor-block-list__layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px; }
+
+.editor-styles-wrapper {
+  background-color: lightgrey; }
+
+.wp-block-gutena-tabs .gutena-tabs-content .wp-block-gutena-tab {
+  background-color: lightgrey; }
+
+.block-editor-block-list__block.swiper-slide {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px dashed #007cba; }
+

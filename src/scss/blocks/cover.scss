@@ -1,0 +1,7 @@
+.wp-block-cover {
+  &.cover-referral {
+    .wp-block-cover__image-background {
+      object-fit: contain;
+    }
+  }
+}

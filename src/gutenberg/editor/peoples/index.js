@@ -1,0 +1,2 @@
+import './peoples';
+import './person';
